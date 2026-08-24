@@ -81,6 +81,11 @@ a{color:var(--triana);text-decoration-thickness:1px;text-underline-offset:2px}
 .b-walk{background:transparent;border:1.5px dashed var(--olive);color:var(--olive);line-height:17px}
 .b-free{background:#B9C0B4;color:#2C3841}
 .b-fly{background:var(--plum)}
+.blk.bkd::before{content:"\2713\00a0";font-weight:600;opacity:.95}
+.blk.pend{outline:1.5px dashed #F2C89B;outline-offset:-2px}
+.blk.pend::before{content:"\2022\00a0";font-weight:700;opacity:.95}
+.sw.bkdsw{background:var(--wine);position:relative}
+.sw.pendsw{background:var(--wine);outline:1.5px dashed var(--naranja);outline-offset:-2px}
 .sunmark{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--naranja)}
 .glegend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 4px;font-size:12.5px;color:var(--soft)}
 .glegend span{display:flex;align-items:center;gap:7px}
@@ -168,7 +173,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-si
 <header>
   <div class="tileband" role="presentation"></div>
   <div class="head-inner">
-    <p class="eyebrow">Nine travellers &middot; four adults, five children &middot; four nights &middot; Aegean A3&nbsp;720 / A3&nbsp;721</p>
+    <p class="eyebrow">Nine travellers &middot; four adults, five teenagers (12&ndash;16) &middot; four nights &middot; Aegean A3&nbsp;720 / A3&nbsp;721</p>
     <h1>Lisbon, Bel&eacute;m, <em>Sintra</em></h1>
     <p>Tuesday 25 to Saturday 29 August 2026, four nights. Base: P&aacute;tio do Tijolo, on the seam between Bairro Alto
     and Pr&iacute;ncipe Real. The programme below is yours &mdash; unchanged in shape. What has been added
@@ -185,10 +190,10 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-si
     <li><a href="#weather">Weather</a></li>
     <li><a href="#map-section">Map</a></li>
     <li><a href="#itinerary">Itinerary</a></li>
-    <li><a href="#activities">Decisions</a></li>
+    <li><a href="#activities">Settled</a></li>
     <li><a href="#walks">Walks</a></li>
     <li><a href="#directory">Directory</a></li>
-    <li><a href="#tobook">Still to book</a></li>
+    <li><a href="#tobook">To book</a></li>
   </ul>
 </nav>
 
@@ -249,7 +254,7 @@ as it happens, is exactly what your plan already assumes.</div>
     <td>Cheaper &mdash; typically &euro;8&ndash;18 to the centre, with Bolt usually the lower of the
     two &mdash; but pickup is not kerbside. You walk from arrivals past the Starbucks and follow the
     TVDE signs to level 2 of the P2 garage, about three minutes. Coordinating three cars from a
-    garage with nine people and a five-year-old is the part nobody costs in.</td></tr>
+    garage with nine people and nine bags is the part nobody costs in.</td></tr>
   <tr><td class="nm">Metro (red line)</td><td class="mono">&euro;1.92 contactless</td>
     <td>Realistically not this trip. It is the fastest option at 16:00 and the cheapest by an order
     of magnitude, but it needs a change and then delivers you nowhere near a hotel reached by a steep
@@ -304,68 +309,78 @@ which is why Bel&eacute;m cannot sit on your arrival day and correctly sits on W
 <b>Sintra needs a full day and an early start</b>, and the Thursday slot is right. Within those
 constraints the week could be reordered; outside them it cannot.</p>
 
-<h3 id="weather">The forecast, day by day</h3>
-<p class="sub">Checked the morning of 24 August, and separately for Lisbon, Sintra and the Cascais
-coast &mdash; because on Thursday the three do not agree, and the disagreement changes the advice.
-Temperatures are daytime high and overnight low.</p>
+<h3 id="weather">Weather</h3>
+<p class="sub">Checked the evening of 24 August. Daily figures for Lisbon, Sintra and the Cascais
+coast separately; period breakdown from the Norwegian Meteorological Institute. Temperatures are
+daytime high and overnight low; percentages are the chance of rain at some point in the day.</p>
 
 <table class="tbl">
-  <tr><th style="width:19%">Day</th><th style="width:20%">Lisbon</th><th style="width:20%">Sintra hills</th><th style="width:19%">Cascais coast</th><th>What it means</th></tr>
+  <tr><th style="width:19%">Day</th><th style="width:20%">Lisbon</th><th style="width:20%">Sintra hills</th><th style="width:19%">Cascais coast</th><th>In short</th></tr>
   <tr><td class="nm">Tue 25<br><span class="mono">Arrival</span></td>
-    <td>24&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">25% rain</span></td>
+    <td>24&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">20% rain</span></td>
     <td>23&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">25%</span></td>
     <td>23&nbsp;/&nbsp;20&nbsp;&deg;C<br><span class="mono">20%</span></td>
-    <td>Fine. A mild evening for the Bairro Alto stroll and dinner &mdash; pleasant rather than hot.</td></tr>
+    <td>Dry. Cloudy morning, brightening through the afternoon. A mild evening for Bairro Alto.</td></tr>
   <tr><td class="nm">Wed 26<br><span class="mono">Bel&eacute;m &amp; Alfama</span></td>
-    <td><b>23&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">75% rain</span></b></td>
+    <td><b>24&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">70% rain</span></b></td>
     <td>22&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">85%</span></td>
     <td>23&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">85%</span></td>
-    <td><b>The problem day.</b> Wet everywhere in the region, on the most exposed programme of the
-    week: a roofless cloister, a riverside fortress, open miradouros, castle ramparts.</td></tr>
+    <td>Wet morning, clearing after midday. About 4&nbsp;mm in total. See below.</td></tr>
   <tr><td class="nm">Thu 27<br><span class="mono">Sintra &amp; coast</span></td>
     <td>23&nbsp;/&nbsp;18&nbsp;&deg;C<br><span class="mono">65% rain</span></td>
     <td><b>22&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">65%</span></b></td>
     <td>23&nbsp;/&nbsp;19&nbsp;&deg;C<br><span class="mono">45%</span></td>
-    <td><b>Split day.</b> The wet risk sits in the hills in the morning; the coast at 45% is
-    materially better. Front-load the palaces, keep the coast half.</td></tr>
+    <td>Rain in the hills in the morning, fair on the coast from early afternoon. See below.</td></tr>
   <tr><td class="nm">Fri 28<br><span class="mono">Art &amp; centre</span></td>
     <td>25&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">15% rain</span></td>
     <td>23&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">15%</span></td>
     <td>23&nbsp;/&nbsp;18&nbsp;&deg;C<br><span class="mono">15%</span></td>
-    <td>The best day of the four, and currently spent half indoors in a museum. This is the whole
-    argument for the swap.</td></tr>
+    <td>Effectively dry &mdash; 0.1&nbsp;mm. Clear morning, partly cloudy afternoon, clear evening.</td></tr>
   <tr><td class="nm">Sat 29<br><span class="mono">Departure</span></td>
     <td>27&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">0% rain</span></td>
     <td>23&nbsp;/&nbsp;17&nbsp;&deg;C<br><span class="mono">0%</span></td>
     <td>23&nbsp;/&nbsp;18&nbsp;&deg;C<br><span class="mono">0%</span></td>
-    <td>Cloudless and 27&nbsp;&deg;C, and you are at Terminal 1 by nine. Nothing to be done about it.</td></tr>
+    <td>Cloudless and 27&nbsp;&deg;C, and you are at Terminal 1 by nine.</td></tr>
 </table>
 
-<div class="flag"><b>The forecast has inverted the usual August logic, and it lands badly.</b>
-Late August in Lisbon normally means 30&nbsp;&deg;C and cloudless; the week you have drawn is
-23&ndash;25&nbsp;&deg;C with rain in the middle of it, and the heat only arrives on the day you fly
-home. The numbers above have held steady across two consecutive daily checks, which makes them worth
-acting on rather than waiting out.
-<p>Read the middle two rows again. Your two wettest days are your two almost entirely outdoor days,
-and your driest day is the one built around a museum. Sintra sits some 200&nbsp;m higher than the
-city and makes its own weather &mdash; note that it runs 1&ndash;2&nbsp;&deg;C cooler and roughly ten
-points wetter than Lisbon on every line of that table. Expect the famous Pena view to be inside a
-cloud rather than above one.</p>
-<p><b>The Thursday nuance is new and useful.</b> At 45%, the Cascais coast is a full twenty points
-drier than the Sintra hills that day. That reverses what you would otherwise conclude: the half of
-Thursday to protect is the <i>coast</i> half, not the palaces. If the morning runs long or the hills
-are streaming, shorten Regaleira rather than dropping Cabo da Roca and Cascais &mdash; the afternoon
-is the better bet, and Cascais has arcades and cafes if it does turn.</p>
-<p>For Wednesday there is a surgical fix, and it is the single most valuable thing in this document:
-<a href="#act-swap"><b>swap Wednesday and Friday</b></a>. Everything that governs those two days
-permits it. It is discussed in full below, with the one real cost &mdash; two restaurant bookings to
-move.</p>
-<p><b>Pack accordingly.</b> Overnight lows of 17&ndash;19&nbsp;&deg;C and daytime highs in the low
-twenties is not what anyone packs for Portugal in August. Light waterproofs for all nine, a warm
-layer each for the castle ramparts and the Sintra hills, and shoes with grip &mdash; Lisbon's
-polished <i>cal&ccedil;ada</i> paving is genuinely treacherous wet, and Alfama is nothing but that.</p></div>
+<h4>The two wet days, by period</h4>
+<p>Both are front-loaded. The headline percentages are whole-day probabilities, not a forecast of a
+wet day &mdash; on Wednesday and Thursday alike the rain falls in the morning and clears from around
+midday.</p>
 
-<p>The party is nine: four adults and five children. That number is under most restaurant radar and
+<table class="tbl">
+  <tr><th style="width:20%">Day</th><th style="width:20%">Morning</th><th style="width:20%">Afternoon</th><th style="width:20%">Evening</th><th>Total</th></tr>
+  <tr><td class="nm">Wed 26</td><td><b>Rain showers</b></td><td><b>Partly cloudy</b></td><td>Partly cloudy</td><td class="mono">4 mm</td></tr>
+  <tr><td class="nm">Thu 27</td><td><b>Rain</b></td><td><b>Fair</b></td><td>Fair</td><td class="mono">4.5 mm</td></tr>
+</table>
+
+<p><b>What it means for Wednesday.</b> The morning is built to absorb it: pastry room, then the
+Jer&oacute;nimos cloister, then MAAT &mdash; all under cover. The Bel&eacute;m Tower exterior, the
+riverside, Alfama's viewpoints and the castle ramparts all sit after 13:30, in the clearance. Wind
+around 6&nbsp;m/s. The one exposed stretch is the cloister itself, which is open to the sky.</p>
+
+<p><b>What it means for Thursday.</b> Pena and Regaleira are in the wet window and there is no way
+around it &mdash; the timed slots are the timed slots, and cloud on the Pena terraces is a normal
+Sintra experience rather than a ruined one. The compensation is that the coast half of the day is the
+drier half twice over: later in the day, and 45% against 65% in the hills. Lunch at Azenhas do Mar,
+Cabo da Roca and Cascais should all fall in fair weather.</p>
+
+<div class="note"><b>Packing.</b> Highs in the low-to-mid twenties and overnight lows of
+17&ndash;19&nbsp;&deg;C is not what anyone packs for Portugal in August. Light waterproofs for all
+nine &mdash; not umbrellas, which are unmanageable in a monument queue. A warm layer each for the
+castle ramparts, the Sintra hills and Cabo da Roca, where the Atlantic wind is constant. And shoes
+with grip: Lisbon's polished <i>cal&ccedil;ada</i> paving is treacherous wet, and Alfama is nothing
+but that.
+<p>Re-check the forecast on Tuesday evening. Three days out these percentages can still move, and
+Wednesday's ordering matters more if the rain runs later, not less.</p></div>
+
+<p>The party is nine: four adults and five young people aged twelve to sixteen &mdash; and that
+second fact matters more than it looks. This is not a group with small children in it. Nobody needs a
+pushchair, a nap, a shuttle bus or a child seat; everyone carries their own bag; and the steep parts
+&mdash; Alfama's stairs, the climb at Pena, the castle ramparts &mdash; are a non-issue. The binding
+constraint is the number nine, not the ages. Where the text below says &ldquo;children&rdquo;, read
+nine capable walkers with teenage patience thresholds rather than teenage legs.
+Nine is under most restaurant radar and
 over the threshold where you can walk in anywhere. Every table below is flagged for whether nine will
 fit and whether it needs calling. Two of your four dinners are in small rooms.</p>
 
@@ -375,8 +390,9 @@ Friday, both of which are written into the plan as late-afternoon items and both
 actually golden-hour items. Details in the day-by-day.</p>
 
 <p>Nothing here is deliberately unscheduled, which is worth naming as a risk rather than a virtue.
-Four consecutive days at this density, with five children, in intermittent rain, will produce one
-afternoon where somebody wants to stop. The most forgiving places to lose ninety minutes are
+Four consecutive days at this density, in intermittent rain, will produce one afternoon where
+somebody wants to stop &mdash; less from tired legs, at these ages, than from a tolerance for
+monuments running out. The most forgiving places to lose ninety minutes are
 Wednesday's Alfama block and Friday's shopping block; both are wanders rather than bookings, and
 both can be shortened without breaking anything downstream.</p>
 
@@ -412,38 +428,42 @@ sunset. Dashed blocks are on foot; solid brass is a vehicle.</p>
       <div class="blk b-car" style="left:44.44%;width:5.56%" title="Airport &rarr; hotel">Airport &rarr; hotel</div>
       <div class="blk b-act" style="left:55.56%;width:2.78%" title="Check-in">Check-in</div>
       <div class="blk b-walk" style="left:61.11%;width:11.11%" title="Bairro Alto">Bairro Alto</div>
-      <div class="blk b-meal" style="left:72.22%;width:13.89%" title="Pal&aacute;cio Chiado">Pal&aacute;cio Chiado</div>
+      <div class="blk b-meal bkd" style="left:72.22%;width:13.89%" title="Pal&aacute;cio Chiado">Pal&aacute;cio Chiado</div>
     </div>
   </div>
   <div class="grow" id="g-wed">
     <div class="glabel"><b>Wed 26</b>Bel&eacute;m &amp; Alfama</div>
     <div class="gtrack" data-sr="7.00" data-ss="20.25">
       <div class="blk b-car" style="left:5.56%;width:2.78%" title="&rarr; Bel&eacute;m">&rarr; Bel&eacute;m</div>
-      <div class="blk b-act" style="left:8.33%;width:8.33%" title="Jer&oacute;nimos">Jer&oacute;nimos</div>
-      <div class="blk b-meal" style="left:16.67%;width:5.56%" title="Past&eacute;is">Past&eacute;is</div>
-      <div class="blk b-act" style="left:22.22%;width:8.33%" title="Tower &amp; MAAT">Tower &amp; MAAT</div>
-      <div class="blk b-car" style="left:30.56%;width:3.89%" title="Tuk-tuk">Tuk-tuk</div>
-      <div class="blk b-meal" style="left:34.44%;width:7.78%" title="Ant&ugrave;">Ant&ugrave;</div>
-      <div class="blk b-walk" style="left:42.22%;width:10.56%" title="Alfama">Alfama</div>
-      <div class="blk b-act" style="left:52.78%;width:11.67%" title="Castelo">Castelo</div>
-      <div class="blk b-car" style="left:64.44%;width:4.44%" title="&rarr; Cais do Sodr&eacute;">&rarr; Cais do Sodr&eacute;</div>
-      <div class="blk b-meal" style="left:69.44%;width:13.89%" title="Monte Mar">Monte Mar</div>
+      <div class="blk b-meal" style="left:8.33%;width:3.61%" title="Past&eacute;is">Past&eacute;is</div>
+      <div class="blk b-act bkd" style="left:11.94%;width:8.89%" title="Jer&oacute;nimos 10:30">Jer&oacute;nimos 10:30</div>
+      <div class="blk b-car" style="left:20.83%;width:1.39%" title="&rarr; MAAT">&rarr; MAAT</div>
+      <div class="blk b-act bkd" style="left:22.22%;width:6.94%" title="MAAT &mdash; untimed">MAAT ~</div>
+      <div class="blk b-car" style="left:29.17%;width:1.39%" title="&rarr; Tower">&rarr; Tower</div>
+      <div class="blk b-act" style="left:30.56%;width:4.17%" title="Tower outside">Tower outside</div>
+      <div class="blk b-car" style="left:34.72%;width:3.33%" title="&rarr; Alfama">&rarr; Alfama</div>
+      <div class="blk b-meal bkd" style="left:38.89%;width:6.94%" title="Ant&ugrave; 15:00">Ant&ugrave; 15:00</div>
+      <div class="blk b-walk" style="left:45.83%;width:9.72%" title="Alfama">Alfama</div>
+      <div class="blk b-act" style="left:55.56%;width:11.11%" title="Castelo">Castelo</div>
+      <div class="blk b-car" style="left:66.67%;width:2.22%" title="&rarr; Cais do Sodr&eacute;">&rarr; Cais do Sodr&eacute;</div>
+      <div class="blk b-meal bkd" style="left:69.44%;width:13.89%" title="Monte Mar">Monte Mar</div>
     </div>
   </div>
   <div class="grow" id="g-thu">
-    <div class="glabel"><b>Thu 27</b>Sintra &amp; the coast</div>
+    <div class="glabel"><b>Thu 27</b>Sintra &amp; coast<br>&#10003; van booked</div>
     <div class="gtrack" data-sr="7.02" data-ss="20.23">
       <div class="blk b-car" style="left:2.78%;width:5.56%" title="&rarr; Sintra">&rarr; Sintra</div>
-      <div class="blk b-act" style="left:8.33%;width:13.89%" title="Pena">Pena</div>
+      <div class="blk b-act bkd" style="left:8.33%;width:13.89%" title="Pena">Pena</div>
       <div class="blk b-car" style="left:22.22%;width:2.78%" title="&rarr; Regaleira">&rarr; Regaleira</div>
-      <div class="blk b-act" style="left:25.00%;width:8.33%" title="Regaleira">Regaleira</div>
-      <div class="blk b-meal" style="left:33.33%;width:11.11%" title="Lunch &amp; old town">Lunch &amp; old town</div>
-      <div class="blk b-car" style="left:44.44%;width:3.33%" title="&rarr; Cabo da Roca">&rarr; Cabo da Roca</div>
-      <div class="blk b-act" style="left:47.78%;width:4.44%" title="Cabo da Roca">Cabo da Roca</div>
-      <div class="blk b-car" style="left:52.22%;width:2.22%" title="&rarr; Cascais">&rarr; Cascais</div>
-      <div class="blk b-act" style="left:54.44%;width:8.89%" title="Cascais">Cascais</div>
+      <div class="blk b-act bkd" style="left:25.00%;width:8.33%" title="Regaleira">Regaleira</div>
+      <div class="blk b-car" style="left:33.33%;width:1.94%" title="&rarr; Azenhas">&rarr; Azenhas</div>
+      <div class="blk b-meal pend" style="left:35.28%;width:8.33%" title="&Aacute;gua e Sal">&Aacute;gua e Sal</div>
+      <div class="blk b-car" style="left:43.61%;width:2.22%" title="&rarr; Cabo da Roca">&rarr; Cabo da Roca</div>
+      <div class="blk b-act" style="left:45.83%;width:5.56%" title="Cabo da Roca">Cabo da Roca</div>
+      <div class="blk b-car" style="left:51.39%;width:2.22%" title="&rarr; Cascais">&rarr; Cascais</div>
+      <div class="blk b-act" style="left:53.61%;width:9.72%" title="Cascais">Cascais</div>
       <div class="blk b-car" style="left:63.33%;width:3.89%" title="&rarr; Lisbon">&rarr; Lisbon</div>
-      <div class="blk b-meal" style="left:67.22%;width:13.33%" title="Trindade">Trindade</div>
+      <div class="blk b-meal bkd" style="left:67.22%;width:13.33%" title="Trindade">Trindade</div>
     </div>
   </div>
   <div class="grow" id="g-fri">
@@ -456,7 +476,7 @@ sunset. Dashed blocks are on foot; solid brass is a vehicle.</p>
       <div class="blk b-meal" style="left:38.89%;width:8.33%" title="Time Out">Time Out</div>
       <div class="blk b-walk" style="left:47.22%;width:13.89%" title="Chiado &amp; Baixa">Chiado &amp; Baixa</div>
       <div class="blk b-act" style="left:61.11%;width:8.33%" title="Miradouro">Miradouro</div>
-      <div class="blk b-meal" style="left:69.44%;width:13.89%" title="S&atilde;o Bento">S&atilde;o Bento</div>
+      <div class="blk b-meal bkd" style="left:69.44%;width:13.89%" title="S&atilde;o Bento">S&atilde;o Bento</div>
     </div>
   </div>
 
@@ -465,7 +485,7 @@ sunset. Dashed blocks are on foot; solid brass is a vehicle.</p>
     <div class="gtrack" data-sr="7.05" data-ss="20.10">
       <div class="blk b-car" style="left:1.39%;width:4.17%" title="Hotel &rarr; airport">&rarr; airport</div>
       <div class="blk b-act" style="left:5.56%;width:11.11%" title="Check-in, security, gate">Terminal 1</div>
-      <div class="blk b-fly" style="left:16.67%;width:21.76%" title="A3 721 to Athens">A3 721 &rarr; Athens</div>
+      <div class="blk b-fly bkd" style="left:16.67%;width:21.76%" title="A3 721 to Athens">A3 721 &rarr; Athens</div>
     </div>
   </div>
   <div class="glegend">
@@ -474,9 +494,11 @@ sunset. Dashed blocks are on foot; solid brass is a vehicle.</p>
     <span><i class="sw b-car"></i> Transfer by car, van or tuk-tuk</span>
     <span><i class="sw walkline"></i> On foot</span>
     <span><i class="sw b-fly"></i> In the air</span>
+    <span><i class="sw bkdsw"></i> &#10003; Booked</span>
+    <span><i class="sw pendsw"></i> &bull; Still to book</span>
   </div>
 </div></div>
-<p class="sub">Read the Wednesday and Thursday rows as a warning rather than a schedule. Wednesday
+<p class="sub">A tick marks a confirmed booking; the single dashed block is Thursday lunch, the only thing still to arrange. Read the Wednesday and Thursday rows as a warning rather than a schedule. Wednesday
 runs eleven hours from the hotel door to the dinner table with one seated break; Thursday runs
 twelve. Both are achievable and neither has slack in it.</p>
 
@@ -500,31 +522,31 @@ better than anything I could put here, and they are one tap away.</p>
 <div class="tiles">
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa&query_place_id=ChIJS5zCw0LLHg0R7euWjjRddYc" target="_blank" rel="noopener">
     <div class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lisboa%20-%20Mosteiro%20dos%20Jer%C3%B3nimos%20-%20Claustro.jpg?width=500" alt="Jer&oacute;nimos Monastery" loading="lazy" onerror="this.remove()"></div>
-    <div class="pb"><div class="pt">Jer&oacute;nimos Monastery</div><div class="pm">09:30 &middot; book ahead</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Jer&oacute;nimos Monastery</div><div class="pm">10:30 slot &middot; queue by 10:10</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa&query_place_id=ChIJW3H9LkXLHg0RZZZttMb27_8" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Past&eacute;is de Bel&eacute;m</div><div class="pm">11:00 &middot; the original</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Past&eacute;is de Bel&eacute;m</div><div class="pm">09:30 &middot; the original</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa" target="_blank" rel="noopener">
     <div class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lisboa%20-%20Jardim%20e%20Torre%20de%20Bel%C3%A9m.jpg?width=500" alt="Bel&eacute;m Tower" loading="lazy" onerror="this.remove()"></div>
-    <div class="pb"><div class="pt">Bel&eacute;m Tower</div><div class="pm">12:00 &middot; timed slot</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Bel&eacute;m Tower</div><div class="pm">13:30 &middot; exterior, after the rain</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=MAAT%20Lisboa&query_place_id=ChIJkfTl003LHg0RxFtZGUxQE8s" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">MAAT</div><div class="pm">12:45 &middot; roof, not galleries</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">MAAT</div><div class="pm">~12:00 &middot; booked, untimed</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Antu%20Alfama%20Lisboa&query_place_id=ChIJT4h3au81GQ0R74BRLJksMBo" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Ant&ugrave; Alfama</div><div class="pm">14:00 &middot; lunch</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Ant&ugrave; Alfama</div><div class="pm">15:00 &middot; booked</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Miradouro%20das%20Portas%20do%20Sol%20Lisboa&query_place_id=ChIJlwybZnY0GQ0RwvOJskKjhrs" target="_blank" rel="noopener">
     <div class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Miradouro%20das%20Portas%20do%20Sol%20-%20Lisboa%20-%20Portugal%20%2845202275525%29.jpg?width=500" alt="Miradouro das Portas do Sol" loading="lazy" onerror="this.remove()"></div>
-    <div class="pb"><div class="pt">Miradouro das Portas do Sol</div><div class="pm">16:00 &middot; the Alfama view</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Miradouro das Portas do Sol</div><div class="pm">16:30 &middot; the Alfama view</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Miradouro%20de%20Santa%20Luzia%20Lisboa&query_place_id=ChIJx-Rwl4QzGQ0RaSfN7SE7IEE" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Miradouro de Santa Luzia</div><div class="pm">16:15 &middot; the tiled one</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Miradouro de Santa Luzia</div><div class="pm">16:50 &middot; the tiled one</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Se%20de%20Lisboa%20Cathedral&query_place_id=ChIJm9xRPnc0GQ0RGWK34RwdbpI" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">S&eacute; de Lisboa</div><div class="pm">17:00 &middot; shuts 18:00</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">S&eacute; de Lisboa</div><div class="pm">Optional &middot; shuts 18:00</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Castelo%20de%20Sao%20Jorge%20Lisboa&query_place_id=ChIJm8MOtHc0GQ0R1zPkmUFwwLQ" target="_blank" rel="noopener">
     <div class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Castelo%20de%20S%C3%A3o%20Jorge%2C%20Lisboa%20%281%29.jpg?width=500" alt="Castelo de S&atilde;o Jorge" loading="lazy" onerror="this.remove()"></div>
-    <div class="pb"><div class="pt">Castelo de S&atilde;o Jorge</div><div class="pm">17:30 &middot; open to 21:00</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Castelo de S&atilde;o Jorge</div><div class="pm">18:00 &middot; open to 21:00</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Monte%20Mar%20Lisboa%20restaurante&query_place_id=ChIJLa-G4YY0GQ0RLU2h24IeqX4" target="_blank" rel="noopener">
     <div class="ph"></div>
     <div class="pb"><div class="pt">Monte Mar Lisboa</div><div class="pm">20:30 &middot; dinner</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
@@ -537,15 +559,21 @@ better than anything I could put here, and they are one tap away.</p>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Quinta%20da%20Regaleira%20Sintra&query_place_id=ChIJe9TGZMLaHg0RI2WK1BbF4b8" target="_blank" rel="noopener">
     <div class="ph"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Po%C3%A7o%20Inici%C3%A1tico%2C%20Quinta%20da%20Regaleira.jpg?width=500" alt="Quinta da Regaleira" loading="lazy" onerror="this.remove()"></div>
     <div class="pb"><div class="pt">Quinta da Regaleira</div><div class="pm">12:30 &middot; timed slot</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
-  <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Centro%20Historico%20de%20Sintra" target="_blank" rel="noopener">
+  <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Azenhas%20do%20Mar%20Colares" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Old Sintra</div><div class="pm">14:00 &middot; lunch and wander</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Azenhas do Mar</div><div class="pm">14:20 &middot; cliff village</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+  <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Agua%20e%20Sal%20Azenhas%20do%20Mar&query_place_id=ChIJxZPzIwncHg0Rk5CoY3UzF5Q" target="_blank" rel="noopener">
+    <div class="ph"></div>
+    <div class="pb"><div class="pt">&Aacute;gua e Sal</div><div class="pm">14:20 &middot; lunch, to book</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+  <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Furnas%20do%20Guincho%20Cascais&query_place_id=ChIJ399tSUTDHg0R0szjLNuXTzU" target="_blank" rel="noopener">
+    <div class="ph"></div>
+    <div class="pb"><div class="pt">Furnas do Guincho</div><div class="pm">Plan B &middot; serves all day</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Cabo%20da%20Roca&query_place_id=ChIJjUNdI8DaHg0Rr7P8mKjYOpU" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Cabo da Roca</div><div class="pm">16:30 &middot; windy, always</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Cabo da Roca</div><div class="pm">16:15 &middot; windy, always</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Cascais%20Portugal&query_place_id=ChIJl5q3eXPEHg0RwrsHGH47DYc" target="_blank" rel="noopener">
     <div class="ph"></div>
-    <div class="pb"><div class="pt">Cascais</div><div class="pm">17:45 &middot; coastal stop</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
+    <div class="pb"><div class="pt">Cascais</div><div class="pm">17:40 &middot; coastal stop</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
   <a class="pcard" href="https://www.google.com/maps/search/?api=1&query=Cervejaria%20Trindade%20Lisboa&query_place_id=ChIJbymNeX80GQ0ROXnZMyq-WxM" target="_blank" rel="noopener">
     <div class="ph"></div>
     <div class="pb"><div class="pt">Trindade Brewery</div><div class="pm">20:00 &middot; dinner</div><div class="pl">Photos &amp; pin &rarr;</div></div></a>
@@ -573,6 +601,11 @@ better than anything I could put here, and they are one tap away.</p>
 </div>
 
 <h3>Hour by hour</h3>
+<p class="sub">Every milestone is labelled for its booking status:
+<span class="tag">Booked</span> confirmed &middot;
+<span class="tag warn">Orange</span> needs action or is an open decision &middot;
+<span class="tag dim">Grey</span> nothing to arrange. One orange label is a real task
+&mdash; Thursday lunch; the rest are decisions taken on the day.</p>
 
 <div class="day">
   <div class="dayhead"><h3>Tuesday 25 August</h3><span class="date">Day 1 &middot; Arrival and Bairro Alto</span></div>
@@ -580,7 +613,7 @@ better than anything I could put here, and they are one tap away.</p>
   <div class="minigantt" data-src="g-tue"></div>
 
   <div class="ev"><time>16:00</time><div>
-    <h4>Land at Humberto Delgado</h4>
+    <h4>Land at Humberto Delgado <span class="tag">Booked</span></h4>
     <p>Terminal 1, which is where every arriving flight goes. Passport control for an intra-Schengen
     arrival is a formality; the bottleneck is baggage and then the road. The airport is unusually
     close to the city &mdash; about seven kilometres &mdash; which is a blessing at eleven in the
@@ -600,7 +633,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>18:00</time><div>
-    <h4>Check in at P&aacute;tio do Tijolo</h4>
+    <h4>Check in at P&aacute;tio do Tijolo <span class="tag">Booked</span></h4>
     <p>A twenty-four room conversion of a former timber yard, hidden behind a plain steel gate on a
     steep cobbled lane, opening into a leafy courtyard with rooftop views over the city towards the
     Tagus. It is quiet in a way Bairro Alto genuinely is not, which is the whole point of being on
@@ -623,7 +656,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>19:00</time><div>
-    <h4>Bairro Alto, before it becomes Bairro Alto</h4>
+    <h4>Bairro Alto, before it becomes Bairro Alto <span class="tag dim">Just walk</span></h4>
     <p>You have accidentally chosen the best possible hour. Bairro Alto is a grid of eighteenth-century
     streets barely wide enough for a car, and it leads two entirely separate lives: until about ten it
     is a residential quarter with laundry over the street, tiny grocers, and restaurants filling up;
@@ -644,9 +677,9 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>21:00</time><div>
-    <h4>Dinner at Pal&aacute;cio Chiado</h4>
+    <h4>Dinner at Pal&aacute;cio Chiado <span class="tag">Booked</span></h4>
     <p>A restored eighteenth-century palace on Rua do Alecrim with a painted ceiling, a grand
-    staircase and a gilded lion suspended over the stairwell. For five children arriving in a new
+    staircase and a gilded lion suspended over the stairwell. For nine people arriving in a new
     country at nine at night, the room does a great deal of work &mdash; this is a place that
     entertains people who are too tired to be entertained. The format is a set of counters and
     kitchens under one roof rather than a single menu, which also solves the perennial problem of
@@ -655,8 +688,8 @@ better than anything I could put here, and they are one tap away.</p>
     room this photogenic needs to bother with. The consistent criticism is service: several recent
     reviewers describe it as brusque or self-important, and one specifically about the booking process.
     Go in expecting a handsome room and competent food rather than warmth, and it will not disappoint.</p>
-    <p>Open until midnight on Tuesdays. A nine o'clock booking is comfortable, but do make it a booking
-    &mdash; nine people walking in at that hour on a summer Tuesday is optimistic.</p>
+    <p>Open until midnight on Tuesdays, so your nine o'clock booking is comfortable even if the transfer
+    from the airport runs long.</p>
     <div class="dress"><b>Dress</b>Smart-casual. The room is grander than the dress code; no jacket
     needed, but this is not the night for the clothes you flew in.</div>
     <div class="links">
@@ -670,41 +703,79 @@ better than anything I could put here, and they are one tap away.</p>
 
 <div class="day">
   <div class="dayhead"><h3>Wednesday 26 August</h3><span class="date">Day 2 &middot; Bel&eacute;m, then Alfama</span></div>
-  <p class="suntime">Sunrise 07:00 &middot; Sunset 20:15 &middot; Lisbon 23&nbsp;&deg;C, low 19&nbsp;&deg;C &middot; <b>75% chance of rain</b> &mdash; the wettest day of the trip</p>
+  <p class="suntime">Sunrise 07:00 &middot; Sunset 20:15 &middot; Lisbon 23&nbsp;&deg;C, low 19&nbsp;&deg;C &middot; <b>75% daily rain probability, but front-loaded</b> &mdash; showers in the morning, clearing to partly cloudy after about midday</p>
   <div class="minigantt" data-src="g-wed"></div>
 
-  <div class="flag"><b>This is the day the plan is most exposed.</b> Three separate problems stack on
-  it: a 75% chance of rain on an entirely outdoor programme, a 10:00 arrival at Jer&oacute;nimos which
-  is the single worst hour of the day to arrive, and a Bel&eacute;m Tower that reopened in May under a
-  new timed-slot system that walk-ups cannot rely on. Each is dealt with below, and the swap with
-  Friday <a href="#act-swap">discussed here</a> solves the first cleanly.</div>
+  <div class="note"><b>This day has been resequenced, and the order below is the new one.</b> The rain
+  is a morning event clearing to partly cloudy after midday, so the indoor items run first
+  &mdash; pastry room, cloister, museum &mdash; and the Bel&eacute;m Tower exterior and riverside come
+  <i>after</i> MAAT, at 13:30, in the clearance. See <a href="#weather">the timing table</a>.
+  <p>Three consequences: the Bel&eacute;m order is Past&eacute;is &rarr; Jer&oacute;nimos (10:30 slot)
+  &rarr; MAAT (untimed, so it flexes) &rarr; Tower, which means one six-minute backtrack west by cab; your Ant&ugrave; booking at
+  <b>15:00</b> now sits perfectly, with a buffer built in; and the S&eacute; becomes tight enough
+  against its 18:00 closing that it is worth dropping. The remaining problem is unchanged &mdash; a 10:00 arrival at Jer&oacute;nimos which
+  is the single worst hour of the day to arrive, which is why it is now 09:30. Dealt with below.</div>
 
   <div class="ev"><time>09:00</time><div>
-    <h4>Leave for Bel&eacute;m</h4>
+    <h4>Leave for Bel&eacute;m <span class="tag warn">Uber on the day</span></h4>
     <p>Six kilometres west along the river. Two Ubers is the simple answer &mdash; roughly fifteen to
     twenty minutes at this hour, before the coaches. Tram 15E from Pra&ccedil;a da Figueira also goes
     there and is a more interesting ride, but it is standing-room-only by half eight in August and
     nine of you will not board together.</p>
-    <p>The reason to leave at nine rather than half nine is queue arithmetic, not distance. See below.</p>
+    <p>Leaving at nine gets you to Past&eacute;is for half nine, its quietest hour, and to the
+    monastery gate for 10:10 &mdash; twenty minutes before your slot. That ordering is deliberate;
+    see below.</p>
     <div class="links">
       <span><a href="https://www.google.com/maps/dir/?api=1&origin=Hotel%20Patio%20do%20Tijolo%2C%20Calcada%20do%20Tijolo%2041A%2C%20Lisboa&destination=Mosteiro%20dos%20Jeronimos%2C%20Lisboa&travelmode=driving" target="_blank" rel="noopener">Route: hotel &rarr; Jer&oacute;nimos</a></span>
     </div>
   </div></div>
 
   <div class="ev"><time>09:30</time><div>
-    <h4>Jer&oacute;nimos Monastery</h4>
+    <h4>Past&eacute;is de Bel&eacute;m <span class="tag dim">No bookings taken</span></h4>
+    <p><b>Pastries before the cloister, not after.</b> Your Jer&oacute;nimos slot is 10:30, and
+    Past&eacute;is opens at 08:00 with its quietest hour around half nine &mdash; the queues here build
+    through the morning, so this is the best possible time to do it rather than the worst. You then
+    walk three hundred metres west to the monastery already fed, arriving for the slot. The recipe
+    came out of the monastery you are about to visit &mdash; the monks sold pastries to survive after the 1834 dissolution &mdash; and
+    the shop has made them to the same secret formula since 1837. They are meaningfully different from
+    a supermarket <i>pastel de nata</i>: thinner, louder pastry and a looser, warmer custard, served
+    with cinnamon and icing sugar on the side. Nearly a hundred thousand Google reviews at 4.6, which
+    for a place this famous is a genuinely remarkable number.</p>
+    <p>The practical point: there are two queues and most visitors join the wrong one. The takeaway
+    line snakes down the street and moves fast; the line to be <b>seated</b> inside also moves
+    quickly and leads to a warren of tiled rooms at the back where you sit down, order properly, and
+    watch the pastry room through a window. With nine people, sit down &mdash; and
+    today especially, since the tiled rooms at the back are the first sheltered hour of a wet morning.
+    Leave by about 10:00. Open 08:00&ndash;22:00 daily.</p>
+    <div class="links">
+      <span>R. de Bel&eacute;m 84&ndash;92, 1300-085 Lisboa</span>
+      <span>+351 21 363 7423</span>
+      <span><a href="https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa&query_place_id=ChIJW3H9LkXLHg0RZZZttMb27_8" target="_blank" rel="noopener">Map pin</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Pasteis%20de%20Belem%2C%20Rua%20de%20Belem%2084%2C%20Lisboa&destination=Mosteiro%20dos%20Jeronimos%2C%20Lisboa&travelmode=walking" target="_blank" rel="noopener">Route to Jer&oacute;nimos</a></span>
+    </div>
+  </div></div>
+
+  <div class="ev"><time>10:10</time><div>
+    <h4>Jer&oacute;nimos Monastery <span class="tag">Booked &middot; 10:30 slot</span></h4>
     <p>The high-water mark of Manueline architecture and, with the tower, one of Lisbon's two UNESCO
     sites. It was paid for out of the spice trade and it shows: the cloister is a two-storey
     limestone thicket of ropes, armillary spheres, coral and sea monsters, carved by people trying to
     render a maritime empire in stone. Vasco da Gama is buried in the church. Allow ninety minutes to
-    two hours for the cloister properly; the plan gives you an hour, which is enough for a good look
-    but not a lingering one.</p>
-    <p><b>The timing needs moving forward.</b> Your plan has you arriving at 10:00. Every source
-    agrees that the worst window at Jer&oacute;nimos is roughly 11:00 to 14:00, when the cruise
-    coaches land, and that peak-season queues run sixty to a hundred and twenty minutes even for
-    people holding tickets &mdash; entry is capacity-controlled, so a ticket buys you a place in a
-    shorter queue, not no queue. Arriving at opening, with a pre-booked timed ticket, is the
-    difference between a ten-minute wait and an hour of nine people standing on hot limestone.</p>
+    two hours for the cloister properly; the revised plan gives you an hour and a quarter, which is
+    enough for a good look but not a lingering one &mdash; and it is entirely under cover, which is
+    the point on this particular morning.</p>
+    <p><b>Be in the queue by 10:10 &mdash; twenty minutes before your slot.</b> A timed ticket here does
+    not work the way most people assume: entry is capacity-controlled, so it puts you in a shorter
+    queue rather than no queue, and peak-season waits run sixty to a hundred and twenty minutes even
+    for ticket-holders. One reviewer holding a pre-booked slot still waited about an hour after
+    arriving at 11:30; another with 15:30 tickets who turned up early was admitted at 15:00. Being
+    near the front of your slot's queue is worth real time. Being much more than twenty minutes early
+    is not.</p>
+    <p>10:30 also sits at the front edge of the worst window &mdash; every source puts the cruise-coach
+    peak at roughly 11:00 to 14:00 &mdash; so the aim is to be through the door promptly and out
+    before it fully builds. If the queue looks impossible when you arrive, the <b>church of Santa
+    Maria de Bel&eacute;m is free, separately accessed and unqueued</b>: the nave and Vasco da Gama's
+    tomb cost nothing.</p>
     <p>Two sources disagree on the opening time: the official monument pages and Google list 09:30,
     while some 2026 guides list 10:00 with an 18:30 summer close. Treat 09:30 as the target and
     confirm on the ticket. The <b>church is free and separate</b> from the ticketed cloister &mdash;
@@ -718,90 +789,105 @@ better than anything I could put here, and they are one tap away.</p>
       <span>+351 21 362 0034</span>
       <span><a href="https://www.museusemonumentos.pt/" target="_blank" rel="noopener">Tickets (MMP)</a></span>
       <span><a href="https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa&query_place_id=ChIJS5zCw0LLHg0R7euWjjRddYc" target="_blank" rel="noopener">Map pin</a></span>
-      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Mosteiro%20dos%20Jeronimos%2C%20Lisboa&destination=Pasteis%20de%20Belem%2C%20Rua%20de%20Belem%2084%2C%20Lisboa&travelmode=walking" target="_blank" rel="noopener">Route to Past&eacute;is de Bel&eacute;m</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Mosteiro%20dos%20Jeronimos%2C%20Lisboa&destination=MAAT%20Lisboa&travelmode=walking" target="_blank" rel="noopener">Route to MAAT</a></span>
     </div>
   </div></div>
 
-  <div class="ev"><time>11:00</time><div>
-    <h4>Past&eacute;is de Bel&eacute;m</h4>
-    <p>Three hundred metres east along Rua de Bel&eacute;m. The recipe came out of the monastery you
-    have just left &mdash; the monks sold pastries to survive after the 1834 dissolution &mdash; and
-    the shop has made them to the same secret formula since 1837. They are meaningfully different from
-    a supermarket <i>pastel de nata</i>: thinner, louder pastry and a looser, warmer custard, served
-    with cinnamon and icing sugar on the side. Nearly a hundred thousand Google reviews at 4.6, which
-    for a place this famous is a genuinely remarkable number.</p>
-    <p>The practical point: there are two queues and most visitors join the wrong one. The takeaway
-    line snakes down the street and moves fast; the line to be <b>seated</b> inside also moves
-    quickly and leads to a warren of tiled rooms at the back where you sit down, order properly, and
-    watch the pastry room through a window. With nine people and five children, sit down. Open
-    08:00&ndash;22:00 daily.</p>
+  <div class="ev"><time>11:45</time><div>
+    <h4>Along the river to MAAT <span class="tag dim">Walk or short cab</span></h4>
+    <p>A little over a kilometre east along the water from Past&eacute;is, about fifteen minutes on
+    foot. If it is still raining hard at this point, take one short cab hop instead &mdash; it is a
+    five-minute fare and there is no shelter on that stretch of riverfront.</p>
     <div class="links">
-      <span>R. de Bel&eacute;m 84&ndash;92, 1300-085 Lisboa</span>
-      <span>+351 21 363 7423</span>
-      <span><a href="https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa&query_place_id=ChIJW3H9LkXLHg0RZZZttMb27_8" target="_blank" rel="noopener">Map pin</a></span>
-      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Pasteis%20de%20Belem%2C%20Rua%20de%20Belem%2084%2C%20Lisboa&destination=Torre%20de%20Belem%2C%20Lisboa&travelmode=walking" target="_blank" rel="noopener">Route to Bel&eacute;m Tower</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Pasteis%20de%20Belem%2C%20Rua%20de%20Belem%2084%2C%20Lisboa&destination=MAAT%20Lisboa&travelmode=walking" target="_blank" rel="noopener">Route to MAAT</a></span>
     </div>
   </div></div>
 
   <div class="ev"><time>12:00</time><div>
-    <h4>Bel&eacute;m Tower and the riverside as far as MAAT</h4>
-    <p><b>The tower changed this year and the change matters.</b> It was closed for the whole of
-    2025&ndash;26 for its first structural restoration since 1998, and reopened on 27 May 2026 under
-    a new entry model: access is now by defined time slots, explicitly introduced to cap the number of
-    people on a spiral staircase that cannot take a crowd. A walk-up at midday &mdash; the middle of
-    the 11:30&ndash;14:30 cruise-coach peak &mdash; is the least likely hour of the week to get nine
-    people in.</p>
-    <p>So: <b>book slots tonight, or plan to admire it from the outside.</b> The second option is
-    less of a loss than it sounds. The tower is a small building whose interior is five modest rooms
-    connected by a single-file staircase where people going up and people coming down take turns; with
-    five children in a queue, in rain, it is a hard sell. The exterior, the bastion and the riverside
-    lawn are free, always open, and are where the photograph everyone actually wants comes from.</p>
-    <p>From the tower, walk east along the water to <b>MAAT</b>, about fifteen minutes. The Kengo
-    Kuma-adjacent wave of white tile by the river is the point rather than what is inside it &mdash;
-    you can walk up over the roof for free and look back at the 25 de Abril bridge, and reviewers are
-    consistently more impressed by the building than the exhibitions. Open Wednesday 10:00&ndash;19:00;
-    <b>closed Tuesdays</b>, which is one of the reasons Bel&eacute;m sits correctly on this day.</p>
-    <div class="dress"><b>Dress</b>The riverside at Bel&eacute;m is open and exposed and the Tagus
-    generates its own wind even on a still day. Layers, and something waterproof.</div>
+    <h4>MAAT <span class="tag">Booked &middot; untimed</span></h4>
+    <p>The ticket is dated but not timed, which makes this the most useful hour in the day: it is
+    indoors, it sits across the tail of the wet window, and it can stretch or shrink without anyone
+    needing to be told. Two buildings &mdash; the preserved Central Tejo power station, whose
+    boiler halls and turbine rooms are a genuinely good hour with children, and the newer wave of
+    white tile by the water.</p>
+    <p>Reviewers are consistently more impressed by the architecture than by what is hung inside it,
+    so do not feel obliged to work through every gallery. The walkable roof is free and gives you the
+    25 de Abril bridge framed against the river &mdash; save it for the way out, when the sky should
+    be opening up. Open Wednesday 10:00&ndash;19:00; <b>closed Tuesdays</b>, which is one of the
+    reasons Bel&eacute;m sits correctly on this day.</p>
+    <p><b>Treat this as Wednesday's shock absorber.</b> The only hard times on the day are the
+    Jer&oacute;nimos slot at 10:30, lunch at 15:00 and dinner at 20:30. Everything between is elastic
+    because of this ticket. If the monastery queue runs long &mdash; entirely possible at that hour
+    &mdash; the time comes out of MAAT and nothing downstream moves. If the sky clears early, cut it
+    short and get to the tower sooner. And if the day has simply run away, you can skip it for the
+    price of the ticket, having lost nothing that was scheduled.</p>
     <div class="links">
-      <span>Av. Bras&iacute;lia, 1400-038 Lisboa</span>
-      <span>+351 21 362 0034</span>
-      <span><a href="https://www.museusemonumentos.pt/" target="_blank" rel="noopener">Slot tickets (MMP)</a></span>
-      <span><a href="https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa" target="_blank" rel="noopener">Tower pin</a></span>
-      <span><a href="https://www.google.com/maps/search/?api=1&query=MAAT%20Lisboa&query_place_id=ChIJkfTl003LHg0RxFtZGUxQE8s" target="_blank" rel="noopener">MAAT pin</a></span>
+      <span>Av. Bras&iacute;lia, 1300-598 Lisboa</span>
+      <span>+351 21 002 8130</span>
+      <span><a href="https://www.google.com/maps/search/?api=1&query=MAAT%20Lisboa&query_place_id=ChIJkfTl003LHg0RxFtZGUxQE8s" target="_blank" rel="noopener">Map pin</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=MAAT%20Lisboa&destination=Torre%20de%20Belem%2C%20Lisboa&travelmode=driving" target="_blank" rel="noopener">Route to Bel&eacute;m Tower</a></span>
     </div>
   </div></div>
 
   <div class="ev"><time>13:30</time><div>
-    <h4>Cross to Alfama</h4>
-    <p><b>Reconsider the tuk-tuk here.</b> Tuk-tuks are the right tool for a short hop up a hill that
-    a car cannot climb &mdash; the Alfama lanes, the run up to the castle. This is not that. Bel&eacute;m
-    to Alfama is eight kilometres of flat, busy riverside avenue. Nine people needs three tuk-tuks;
-    they are slower than cars, open to the weather on a day forecast at 75% rain, and priced per
-    vehicle at tourist rates. Thirty minutes door to door is optimistic in afternoon traffic, and you
-    have a 14:00 table.</p>
-    <p>Two Ubers or Bolts do the same journey faster, drier, and for less. If you want the tuk-tuk
-    experience &mdash; and it is a good one &mdash; take them <b>later</b>, for the climb from the S&eacute;
-    up to the castle at half five, which is short, steep, genuinely fun and exactly what they are for.</p>
+    <h4>Bel&eacute;m Tower &mdash; the outside, in the clearing <span class="tag warn">No slot &mdash; decide at the door</span></h4>
+    <p><b>This is the change you have just made, and it is the right one.</b> The tower sits two and a
+    half kilometres back west of MAAT, so it is a six-minute cab rather than a walk &mdash; the one
+    piece of backtracking the day now contains, and cheap at the price. What you buy with it is the
+    most photogenic building in Lisbon in afternoon light instead of morning drizzle.</p>
+    <p><b>On going inside &mdash; a judgement call at the door.</b> The tower reopened on 27 May 2026
+    after its first structural restoration since 1998, under a timed-slot system designed to cap
+    numbers on a staircase that cannot take a crowd. You have no slot, and getting one on the spot is
+    unlikely though not impossible at this hour. That is
+    less of a loss than it sounds: the interior is five modest rooms on a single-file staircase where
+    people going up and people coming down take turns. The exterior, the bastion and the riverside
+    lawn are free, always open, and are where the photograph everyone actually wants comes from.
+    That said, with teenagers rather than small children a queue on a staircase is a fair proposition
+    rather than a trial &mdash; if a slot happens to be free when you arrive, take it. Forty-five
+    minutes outside is plenty; an hour and a quarter if you get in.</p>
+    <div class="dress"><b>Dress</b>The riverside at Bel&eacute;m is open and exposed, and the Tagus
+    generates its own wind even on a still day. Keep the waterproofs on until you see how the
+    clearance has actually landed.</div>
+    <div class="links">
+      <span>Av. Bras&iacute;lia, 1400-038 Lisboa</span>
+      <span>+351 21 362 0034</span>
+      <span><a href="https://www.museusemonumentos.pt/" target="_blank" rel="noopener">Slot availability (MMP)</a></span>
+      <span><a href="https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa" target="_blank" rel="noopener">Map pin</a></span>
+    </div>
+  </div></div>
+
+  <div class="ev"><time>14:15</time><div>
+    <h4>Cross to Alfama <span class="tag warn">Uber on the day</span></h4>
+    <p><b>Not by tuk-tuk.</b> Tuk-tuks are the right tool for a short hop up a hill a car cannot climb
+    &mdash; the Alfama lanes, the run to the castle. This is not that. Bel&eacute;m to Alfama is nine
+    kilometres of flat, busy riverside avenue. Nine people needs three of them; they are slower than
+    cars, open to the weather, and priced per vehicle at tourist rates.</p>
+    <p>Two Ubers or Bolts do it faster, drier and for less &mdash; about twenty-five minutes at this
+    hour. Save the tuk-tuk for the climb from the S&eacute; up to the castle at half five, which is
+    short, steep, genuinely fun and exactly what they are for.</p>
     <div class="links">
       <span><a href="https://www.google.com/maps/dir/?api=1&origin=Torre%20de%20Belem%2C%20Lisboa&destination=Antu%20Alfama%2C%20Beco%20de%20Sao%20Miguel%2C%20Lisboa&travelmode=driving" target="_blank" rel="noopener">Route: Bel&eacute;m &rarr; Ant&ugrave; Alfama</a></span>
     </div>
   </div></div>
 
-  <div class="ev"><time>14:00</time><div>
-    <h4>Lunch at Ant&ugrave; Alfama</h4>
+  <div class="ev"><time>15:00</time><div>
+    <h4>Lunch at Ant&ugrave; Alfama <span class="tag">Booked &middot; 15:00</span></h4>
     <p>Tucked into Beco de S&atilde;o Miguel in the middle of the Alfama maze. 4.6 across eighteen
     hundred reviews, which for a restaurant in the most touristed quarter of the city is unusual and
     says something real. Octopus with black rice is the dish that comes up in review after review;
     the lamb, the tempura aubergine and the chicken wings all get named too, and one reviewer
     specifically records their children demolishing the wings and the lamb, which is the endorsement
     that matters here.</p>
-    <p><b>It is small.</b> Multiple reviewers say so directly, and one notes being lucky to be seated
-    immediately. Nine people at 14:00 on a summer Wednesday without a reservation is not a plan.
-    Call. Open 09:00&ndash;23:30 daily, so the time itself is not the issue &mdash; the room is.</p>
+    <p><b>Your 15:00 booking is the right time.</b> It happens to sit
+    fifteen minutes later than the reordered morning strictly requires, which is a gift rather than a
+    problem: it gives you a genuine buffer after the tower and absorbs a slow cab across town without
+    anyone watching the clock. The room is small &mdash; multiple reviewers say so directly, and one
+    notes being lucky to be seated immediately &mdash; so the booking was always going to be the thing
+    that made this work. Open 09:00&ndash;23:30 daily, so the time itself is not the issue &mdash; the room is.</p>
     <p>The other thing to note is pace: the same reviews that praise the food mention waits for it.
-    That is fine at a two-hour lunch and a problem if you are trying to be at the castle by half five.
-    Order promptly.</p>
+    With a 15:00 sitting and the castle open until 21:00 there is no longer a hard stop behind you,
+    so this can be the unhurried meal of the trip. Keep it to about seventy-five minutes and the rest
+    of the day stays comfortable.</p>
     <div class="links">
       <span>Beco de S&atilde;o Miguel, 1100-538 Lisboa</span>
       <span>+351 21 887 0649</span>
@@ -810,8 +896,8 @@ better than anything I could put here, and they are one tap away.</p>
     </div>
   </div></div>
 
-  <div class="ev"><time>15:30</time><div>
-    <h4>Alfama on foot: Portas do Sol, Santa Luzia, the S&eacute;</h4>
+  <div class="ev"><time>16:15</time><div>
+    <h4>Alfama on foot: Portas do Sol, Santa Luzia, the S&eacute; <span class="tag dim">Nothing to book</span></h4>
     <p>Alfama is the pre-earthquake city &mdash; the quarter built on rock that survived 1755 when the
     rest fell down &mdash; and it is less a neighbourhood than a slope with streets poured over it. It
     does not reward navigation. The two viewpoints are two minutes apart on the same terrace above it:
@@ -822,9 +908,13 @@ better than anything I could put here, and they are one tap away.</p>
     make exactly that comparison.</p>
     <p>Then downhill to the <b>S&eacute;</b>, the fortress-cathedral begun in 1147 immediately after the
     city was taken, with two blunt bell towers that were built to be defended. <b>It closes at 18:00
-    and is shut all day Sunday</b> &mdash; Wednesday is fine, but do it before the castle, not after.
+    and is shut all day Sunday.</b> With lunch at 15:00 this is the one casualty of the reordering:
+    you would need to do both viewpoints in forty minutes and be at the cathedral door by 17:15.
+    Doable, but only if nobody dawdles. <b>My advice is to let it go</b> &mdash; give the time to the
+    miradouros, which are the better half of this block, do not close, and are where the light is.
+    The S&eacute;'s exterior is on your walking route to the castle either way.
     Entry to the nave is free; the cloister and treasury are ticketed and, honestly, skippable with
-    children. Reviewers with kids note that the interior enforces silence firmly.</p>
+    children. Reviewers note that the interior enforces silence firmly.</p>
     <p>This is the block to shorten if the day is running late or the rain has arrived. Nothing here is
     booked and nothing downstream depends on it.</p>
     <div class="dress"><b>Dress</b>Shoulders and knees covered for the cathedral. Alfama is stairs,
@@ -838,22 +928,23 @@ better than anything I could put here, and they are one tap away.</p>
     </div>
   </div></div>
 
-  <div class="ev"><time>17:30</time><div>
-    <h4>Castelo de S&atilde;o Jorge</h4>
+  <div class="ev"><time>18:00</time><div>
+    <h4>Castelo de S&atilde;o Jorge <span class="tag dim">Tickets on the gate</span></h4>
     <p>The Moorish citadel on the highest of Lisbon's hills, taken in 1147, royal residence for four
     centuries, and now eleven towers, a stretch of walkable rampart, an archaeological site and the
     best 360-degree view in the city. Children get the run of the walls, which is the main event as
     far as they are concerned. Peacocks wander the grounds. Allow ninety minutes to two hours.</p>
     <p><b>Open until 21:00</b>, which is later than most people assume and changes what this slot can
-    be. Sunset is at 20:15. Arriving at half five gives you the low western light across the whole
+    be. Sunset is at 20:15. Arriving at six gives you the low western light across the whole
     city and the Tagus, which is the single best hour to be up there &mdash; but it also means that if
     you want to actually watch the sun go down from the ramparts, you are choosing between that and a
     half-eight dinner table across town. You cannot have both. My suggestion: take the light, leave
-    around 19:30, and let Friday's miradouro be the sunset.</p>
+    around 20:00, and let Friday's miradouro be the sunset &mdash; a two-hour visit from six is the
+    right length, and it puts you at the dock in good time.</p>
     <p>The climb up from the S&eacute; is short but genuinely steep. This is the tuk-tuk ride worth
     taking.</p>
     <div class="dress"><b>Dress</b>Exposed ramparts, uneven stone, no handrails in places. Proper
-    shoes, and something warm for the children &mdash; at 120 metres with the Atlantic wind coming up
+    shoes, and a warm layer each &mdash; at 120 metres with the Atlantic wind coming up
     the estuary it is noticeably cooler than street level after seven.</div>
     <div class="links">
       <span>R. de Santa Cruz do Castelo, 1100-129 Lisboa</span>
@@ -864,7 +955,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>20:30</time><div>
-    <h4>Dinner at Monte Mar Lisboa</h4>
+    <h4>Dinner at Monte Mar Lisboa <span class="tag">Booked</span></h4>
     <p>A converted riverside warehouse on the Cais do Sodr&eacute; docks, all glass and terrace, looking
     straight out at the water and the 25 de Abril bridge. It is a seafood house: octopus salad, grilled
     fish of the day, hake, and a rice that reviewers single out repeatedly. The view is the reason
@@ -875,8 +966,8 @@ better than anything I could put here, and they are one tap away.</p>
     prawns previously frozen and the bread stale. It is also price-band four. This is not a reason to
     cancel; it is a reason to order the grilled whole fish and the octopus, which are what the kitchen
     is actually built around, and to sit outside if the weather allows.</p>
-    <p>Open daily to 23:00, so 20:30 leaves a comfortable two and a half hours. Book it: nine people
-    with a view table on a summer night is not a walk-in. Note there is a second Monte Mar counter
+    <p>Open daily to 23:00, so your 20:30 booking leaves a comfortable two and a half hours. Ask for a
+    terrace table when you arrive if one was not specified. Note there is a second Monte Mar counter
     inside Time Out Market &mdash; different room, different experience; you want the one on Rua da
     Cintura do Porto.</p>
     <div class="dress"><b>Dress</b>Smart-casual, and bring a layer for the terrace. The dock is right
@@ -892,7 +983,7 @@ better than anything I could put here, and they are one tap away.</p>
 
 <div class="day">
   <div class="dayhead"><h3>Thursday 27 August</h3><span class="date">Day 3 &middot; Sintra and the Atlantic edge</span></div>
-  <p class="suntime">Sunrise 07:01 &middot; Sunset 20:14 &middot; Sintra 22&nbsp;&deg;C / <b>65% rain</b> &middot; Cascais coast 23&nbsp;&deg;C / <b>45% rain</b> &middot; lows near 17&nbsp;&deg;C in the hills</p>
+  <p class="suntime">Sunrise 07:01 &middot; Sunset 20:14 &middot; Rain in the hills in the morning, turning <b>fair from early afternoon</b> &middot; Sintra 22&nbsp;&deg;C / 65% &middot; Cascais 23&nbsp;&deg;C / 45% &middot; lows near 17&nbsp;&deg;C</p>
   <div class="minigantt" data-src="g-thu"></div>
 
   <div class="flag"><b>The most important correction in this document.</b> Your plan says
@@ -905,12 +996,13 @@ better than anything I could put here, and they are one tap away.</p>
   departure. You would park in Sintra town, queue for the 434 bus, ride twenty to thirty minutes to
   the park gate, then walk fifteen to thirty minutes uphill or take the on-demand shuttle &mdash;
   adding forty-five to sixty minutes and a great deal of standing around, in rain, with five
-  children. <b>Hire a driver and a nine-seat van for the day.</b> It solves Pena access, Regaleira's
-  non-existent parking, Cabo da Roca and Cascais in one booking, and it is the difference between this
-  day working and this day being endured. <a href="#act-sintra">Options below</a>.</p></div>
+  children. <b>Your nine-seat van and driver are booked, and that single reservation is what makes this day
+  work.</b> It solves Pena access, Regaleira's non-existent parking, and the run out to Cabo da Roca
+  and Cascais in one stroke. Worth one person in the group knowing why, in case anyone proposes a
+  shortcut on the morning.</p></div>
 
   <div class="ev"><time>08:30</time><div>
-    <h4>Leave Lisbon</h4>
+    <h4>Leave Lisbon <span class="tag">Booked</span></h4>
     <p>Thirty kilometres northwest, about forty minutes clear or an hour once the Sintra approach
     starts backing up &mdash; and in August it starts backing up early. Leaving at half eight is
     right; leaving at eight would be righter. If you have gone with a driver, this is when the
@@ -921,7 +1013,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>09:30</time><div>
-    <h4>Pena Palace and park</h4>
+    <h4>Pena Palace and park <span class="tag">Booked</span></h4>
     <p>Ferdinand II's Romantic fantasy on the second-highest peak of the Sintra range: a ruined
     monastery rebuilt in the 1840s in yellow and red and tile, half Neo-Manueline, half Moorish
     revival, entirely deliberate. It is visible from Lisbon on a clear day. The interior is the royal
@@ -930,21 +1022,23 @@ better than anything I could put here, and they are one tap away.</p>
     Allow two to three hours for all three.</p>
     <p><b>Two hard constraints.</b> First, palace entry is by timed slot in fifteen- or thirty-minute
     blocks, and in July&ndash;August the slots people want sell out three to five days ahead. Walk-up
-    visitors in peak season can wait up to three hours for the next available slot. <b>Book online
-    tonight</b> at parquesdesintra.pt; the reschedule policy is free within a year, so there is no
-    downside to committing. Second, the gate is not the palace: from the park entrance it is a
+    visitors in peak season can wait up to three hours for the next available slot. Yours is booked, which is
+    the single most important thing that was done in advance. Second, the gate is not the palace: from the park entrance it is a
     fifteen- to thirty-minute climb, or the small paid shuttle, <b>which must be bought in advance</b>
-    and does not always run when it is busiest. With five children, buy the shuttle.</p>
-    <p>Arrive at the gate at least thirty minutes before your slot. If 09:30 slots have gone, take the
-    earliest you can get and use the park first &mdash; that reorders the day slightly and costs
-    nothing.</p>
+    and does not always run when it is busiest. For this group the walk is genuinely optional
+    &mdash; fifteen to thirty minutes uphill on a made path is nothing to a fourteen-year-old, and it
+    goes through the better part of the park. Buy the shuttle only as rain insurance, and buy it in
+    advance if you want that option at all.</p>
+    <p>Arrive at the gate at least thirty minutes before your slot &mdash; the driver can take you
+    to it directly, which is most of what the van was booked for. If you are running early, use the
+    park first; it is the part most visitors shortchange.</p>
     <p>One honest note on expectations: several reviewers find the interior small for the ticket price
     and rate the park and terraces higher. And with a 65% chance of rain, the view from the terraces
     may simply not exist &mdash; Sintra makes its own cloud. A park-only ticket is a legitimate fallback
     if the forecast holds and the interior queue looks grim.</p>
     <div class="dress"><b>Dress</b>Sintra is several degrees cooler than Lisbon and much wetter;
     it is a temperate rainforest microclimate, not a Portuguese summer. Proper layers and waterproofs
-    for everyone, and shoes for steep wet cobbles and forest path. This is the day the children will be
+    for everyone, and shoes for steep wet cobbles and forest path. This is the day somebody will be
     cold if nobody packed for it.</div>
     <div class="links">
       <span>Estrada da Pena, 2710-609 Sintra</span>
@@ -956,20 +1050,20 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>12:00</time><div>
-    <h4>Quinta da Regaleira and the Initiation Well</h4>
+    <h4>Quinta da Regaleira and the Initiation Well <span class="tag">Booked</span></h4>
     <p>Built 1904&ndash;1910 for a millionaire collector by an Italian opera-set designer, and it
     looks it: a Neo-Manueline palace bristling with gargoyles, four hectares of gardens threaded with
     grottoes, lakes and a tunnel network, and at the centre the <b>Po&ccedil;o Inici&aacute;tico</b>
     &mdash; a twenty-seven-metre inverted tower with a spiral staircase of nine landings descending to
     a Templar cross set in the floor. It is the most purely enjoyable place in Sintra for children,
     who care nothing for the Masonic symbolism and a great deal about the fact that you exit through a
-    tunnel. Under-15s must be accompanied throughout.</p>
+    tunnel. Under-15s must be accompanied throughout, which covers your two youngest.</p>
     <p><b>Do not go to the well first.</b> This is the single mistake almost everyone makes and your
     12:00 arrival walks straight into it: midday is exactly when the coach groups queue at the well.
     Go the other way &mdash; the chapel, the lake and the stepping stones, the upper gardens &mdash;
-    and come back to the well at the end, by which time the queue has thinned. Entry is also by timed
-    slot every thirty minutes with an hour's grace, and peak slots between 10:00 and 14:00 sell out
-    days in advance in high season. Book tonight.</p>
+    and come back to the well at the end, by which time the queue has thinned. Your entry is a timed slot with an hour's grace
+    after the stated time, so there is a little elasticity if Pena runs long &mdash; but only an
+    hour's worth.</p>
     <p><b>Conflicting hours, worth confirming.</b> The estate's own listings and most 2026 guides give
     10:00&ndash;19:30 in summer with last entry 17:30; Google currently shows 10:00&ndash;17:30.
     Prices also disagree &mdash; some sources still show the old &euro;15 adult rate against a
@@ -986,36 +1080,68 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>14:00</time><div>
-    <h4>Lunch and the historic centre of Sintra</h4>
-    <p>Regaleira is a five- to ten-minute walk from the centre, downhill on the way in and uphill on
-    the way back. The old town is a handful of steep lanes below the National Palace, which is the
-    one with the two enormous conical kitchen chimneys you can see from everywhere. You are not going
-    inside it &mdash; the day has no room &mdash; but it is the anchor of the square you will eat in.</p>
-    <p>This is deliberately the loosest block in the day, and it should stay that way. After Pena and
-    Regaleira back to back, two hours of sitting down and drifting is not indulgence, it is what makes
-    the coast half of the day survivable. The local pastries to look for are <i>travesseiros</i> and
-    <i>queijadas</i>, both worth the detour.</p>
-    <p>No booking is recommended here because no one restaurant is worth committing nine people to
-    sight unseen &mdash; the centre is heavily touristed and quality is uneven. Walk the square, look
-    at what is full of Portuguese families, and take that.</p>
+    <h4>Down to the coast at Azenhas do Mar <span class="tag dim">Van, already booked</span></h4>
+    <p>Twenty minutes north-west out of Sintra, dropping out of the hills to the Atlantic. This is the
+    detour that makes the day, and it exists because you have a driver &mdash; without one it would be
+    an argument about parking.</p>
+    <p><b>Why not eat in Sintra.</b> The old town at two in the afternoon is the most congested hour
+    in the most congested square of the region, and quality there is uneven. The point that decides it
+    is the weather: Thursday's rain sits over the hills in the morning and clears on the coast in the
+    afternoon. Eating in Sintra means eating in the tail of the wet. Driving twenty minutes west means
+    eating in the clearance, with the ocean in front of you.</p>
     <div class="links">
-      <span><a href="https://www.google.com/maps/search/?api=1&query=Centro%20Historico%20de%20Sintra" target="_blank" rel="noopener">Historic centre pin</a></span>
-      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Centro%20Historico%20de%20Sintra&destination=Cabo%20da%20Roca%2C%20Colares&travelmode=driving" target="_blank" rel="noopener">Route to Cabo da Roca</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Quinta%20da%20Regaleira%2C%20Sintra&destination=Agua%20e%20Sal%2C%20Azenhas%20do%20Mar&travelmode=driving" target="_blank" rel="noopener">Route: Regaleira &rarr; Azenhas do Mar</a></span>
     </div>
   </div></div>
 
-  <div class="ev"><time>16:00</time><div>
-    <h4>Cabo da Roca</h4>
+  <div class="ev"><time>14:20</time><div>
+    <h4>Lunch at &Aacute;gua e Sal, Azenhas do Mar <span class="tag warn">Not yet booked</span></h4>
+    <p>Azenhas do Mar is a white village stacked down a cliff face with a natural sea pool cut into
+    the rock at the bottom &mdash; a sight in its own right rather than merely somewhere to eat. Ten
+    minutes walking round it before or after lunch is well spent. &Aacute;gua e Sal sits on the
+    village square at the top.</p>
+    <p>Rated 4.5 across roughly 1,300 reviews. Reviewers consistently praise the freshness and
+    simplicity of the fish &mdash; grilled, traditional, nothing elaborate &mdash; along with fast,
+    friendly service; oysters, grouper and lobster salad all get named. The honest counterweight, from
+    a reviewer sent there by a guide: portions of the seafood rice run smaller than a city equivalent
+    for the price. Order the grilled fish of the day rather than the rice and that complaint
+    disappears.</p>
+    <p><b>This is not booked yet, and it is the last open reservation of the trip.</b> Lunch service
+    ends at 16:00 on Thursdays, so 14:20 is comfortable but not elastic, and nine covers in a village
+    restaurant in August is not a walk-in. Call today. If the morning then overruns on the day,
+    telephone from the van rather than turning up late.</p>
+    <div class="dress"><b>Dress</b>Casual, but the square is on an exposed clifftop and the wind off
+    the Atlantic is constant. Bring the layer you were going to need at Cabo da Roca anyway.</div>
+    <div class="links">
+      <span>Largo do Padre Ant&oacute;nio 5, 2705-098 Colares</span>
+      <span>+351 21 408 3362</span>
+      <span><a href="https://www.google.com/maps/search/?api=1&query=Agua%20e%20Sal%20Azenhas%20do%20Mar&query_place_id=ChIJxZPzIwncHg0Rk5CoY3UzF5Q" target="_blank" rel="noopener">Map pin</a></span>
+      <span><a href="https://www.google.com/maps/dir/?api=1&origin=Agua%20e%20Sal%2C%20Azenhas%20do%20Mar&destination=Cabo%20da%20Roca%2C%20Colares&travelmode=driving" target="_blank" rel="noopener">Route to Cabo da Roca</a></span>
+    </div>
+    <div class="note"><b>Plan B &mdash; Furnas do Guincho.</b> If the morning runs late and 16:00
+    becomes unreachable, do not scramble for a table in Sintra. Take Cabo da Roca first and eat
+    afterwards at Furnas do Guincho, on the coast road between the cape and Cascais: 4.5 across nearly
+    3,900 reviews, ocean-facing, free parking, big enough to absorb nine without notice, and &mdash;
+    the reason it is the fallback &mdash; <b>it serves continuously from 12:30 until midnight</b>,
+    where almost every other kitchen on this coast shuts lunch at 16:00. That version of the day runs
+    Cabo da Roca 14:45, lunch 15:45, Cascais 17:30.
+    +351 21 486 9243 &middot;
+    <a href="https://www.furnasdoguincho.pt/" target="_blank" rel="noopener">furnasdoguincho.pt</a> &middot;
+    <a href="https://www.google.com/maps/search/?api=1&query=Furnas%20do%20Guincho%20Cascais&query_place_id=ChIJ399tSUTDHg0R0szjLNuXTzU" target="_blank" rel="noopener">map pin</a></div>
+  </div></div>
+
+  <div class="ev"><time>16:15</time><div>
+    <h4>Cabo da Roca <span class="tag dim">Free, always open</span></h4>
     <p>The westernmost point of continental Europe, 140 metres of cliff above the Atlantic with a
     lighthouse working since 1772 and a stone marker carrying Cam&otilde;es' line about where the land
     ends and the sea begins. It is a twenty- to thirty-minute stop and the honest reviews say so:
     there is nothing there but the edge, and that is the whole point. Free, always open, parking
     plentiful, and step-free access to the viewing platform.</p>
     <p><b>It is always windy and today it may also be wet.</b> Review after review leads with the
-    wind &mdash; hold onto hats, phones and small children near the railings, and be clear with the
-    kids about the cliff edge before you get out of the vehicle. That said, the updated forecast argues
-    <i>for</i> this stop rather than against it: the coast sits at 45% on Thursday against 65% in the
-    Sintra hills, so the afternoon is the drier half of your day. Cut Regaleira short if the morning
+    wind &mdash; hold onto hats and phones, and keep an eye on where people stand
+    &mdash; the drop is unfenced in places and the gusts are strong enough to matter to adults. That said, the forecast now argues firmly
+    <i>for</i> this stop: Thursday's rain falls in the morning and the afternoon turns fair, with the
+    coast at 45% against 65% in the hills. You should reach the cape in the good half of the day. Cut Regaleira short if the morning
     overruns, not this. Only abandon the cape if it is actually raining when you reach the car park
     &mdash; in cloud there is nothing to see, and Cascais has arcades and cafes instead.</p>
     <div class="dress"><b>Dress</b>Windproof outer layer for everyone, no exceptions. This is the
@@ -1029,9 +1155,9 @@ better than anything I could put here, and they are one tap away.</p>
     </div>
   </div></div>
 
-  <div class="ev"><time>17:30</time><div>
-    <h4>Cascais</h4>
-    <p>Half an hour south down the coast road, and a complete change of register: a fishing town that
+  <div class="ev"><time>17:40</time><div>
+    <h4>Cascais <span class="tag dim">Nothing to book</span></h4>
+    <p>Twenty-five minutes south down the Guincho coast road, and a complete change of register: a fishing town that
     became the Portuguese royal family's summer resort in the 1870s and never quite stopped being
     smart. A compact old centre of pedestrian lanes and tiled facades, a marina, the small beaches of
     Praia da Rainha and Praia da Conceicao right in the town, and the Boca do Inferno sea chasm a
@@ -1046,7 +1172,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>20:00</time><div>
-    <h4>Dinner at Trindade</h4>
+    <h4>Dinner at Trindade <span class="tag">Booked</span></h4>
     <p>The best-placed dinner of the trip and the easiest: a former thirteenth-century monastery
     converted into Portugal's oldest brewery in 1836, with vaulted halls covered in extraordinary
     nineteenth-century tile murals, a big courtyard, and &mdash; crucially &mdash; the scale to take
@@ -1057,8 +1183,9 @@ better than anything I could put here, and they are one tap away.</p>
     is a very large, very lively room &mdash; and occasionally disengaged service. Neither matters much
     with children at the table, and the noise is arguably an advantage.</p>
     <p>And it is <b>five minutes' walk from the hotel</b>, uphill, which after a twelve-hour day in
-    Sintra is worth more than any menu. Open to midnight on Thursdays. Book it, but this is the one
-    where nine walking in has a fighting chance.</p>
+    Sintra is worth more than any menu. Open to midnight on Thursdays, and your 20:00 booking is the
+    easiest of the four to keep &mdash; this is a room that absorbs a late arrival without fuss, which
+    matters at the end of a twelve-hour day.</p>
     <div class="dress"><b>Dress</b>Nothing required. Come as you are off the road.</div>
     <div class="links">
       <span>R. Nova da Trindade 20C, 1200-303 Lisboa</span>
@@ -1071,11 +1198,11 @@ better than anything I could put here, and they are one tap away.</p>
 
 <div class="day">
   <div class="dayhead"><h3>Friday 28 August</h3><span class="date">Day 4 &middot; Art, market and the centre</span></div>
-  <p class="suntime">Sunrise 07:02 &middot; Sunset 20:12 &middot; Lisbon 25&nbsp;&deg;C, low 17&nbsp;&deg;C &middot; 15% chance of rain &mdash; the driest day of the trip</p>
+  <p class="suntime">Sunrise 07:02 &middot; Sunset 20:12 &middot; Lisbon 25&nbsp;&deg;C, low 17&nbsp;&deg;C &middot; clear morning, partly cloudy afternoon, clear evening &mdash; effectively dry, 0.1&nbsp;mm</p>
   <div class="minigantt" data-src="g-fri"></div>
 
   <div class="ev"><time>10:00</time><div>
-    <h4>Calouste Gulbenkian Museum</h4>
+    <h4>Calouste Gulbenkian Museum <span class="tag dim">Tickets on arrival</span></h4>
     <p>One man's collection, and one of the great private collections anywhere: an Armenian oil
     magnate who spent sixty years buying with an eye that almost never slipped, and left the lot to
     Portugal. Egyptian and Mesopotamian antiquities, Persian and Islamic art, Chinese porcelain,
@@ -1100,14 +1227,14 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>12:00</time><div>
-    <h4>The gardens, and the walk down to the centre</h4>
+    <h4>The gardens, and the walk down to the centre <span class="tag dim">Free</span></h4>
     <p>Do not skip the garden for the museum. Seven and a half hectares of modernist landscape around
     a lake, laid out in the 1960s, free to enter, full of ducks and shade and places for children to
     be loud after two hours of being quiet. It is arguably the best public garden in Lisbon and most
     visitors walk straight past it.</p>
     <p>From there it is roughly thirty-five minutes on foot down to Restauradores and the top of Baixa,
     or ten minutes by Metro from S&atilde;o Sebasti&atilde;o. The walk is pleasant and downhill; with
-    five children who have another eight hours ahead of them, the Metro is the wiser call. Contactless
+    another eight hours ahead of you, the Metro is still the wiser call. Contactless
     cards work at the gates.</p>
     <div class="links">
       <span><a href="https://www.google.com/maps/search/?api=1&query=Jardim%20Calouste%20Gulbenkian%20Lisboa" target="_blank" rel="noopener">Gardens pin</a></span>
@@ -1116,7 +1243,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>13:00</time><div>
-    <h4>Shopping: Chiado, and the Baixa grid</h4>
+    <h4>Shopping: Chiado, and the Baixa grid <span class="tag dim">Unscheduled</span></h4>
     <p>Two different things sit next to each other here and it is worth knowing which you are in.
     <b>Baixa</b> is the Pombaline grid rebuilt on a drawing board after the 1755 earthquake &mdash;
     Rua Augusta running arrow-straight from Rossio to the triumphal arch and Pra&ccedil;a do
@@ -1136,7 +1263,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>15:00</time><div>
-    <h4>Late lunch at Time Out Market</h4>
+    <h4>Late lunch at Time Out Market <span class="tag dim">No bookings taken</span></h4>
     <p>Half of the nineteenth-century Mercado da Ribeira, taken over in 2014 and filled with counters
     from Lisbon restaurants that would otherwise be scattered across the city &mdash; including a
     Monte Mar and a Caf&eacute; de S&atilde;o Bento, both of which you are otherwise visiting in their
@@ -1147,8 +1274,8 @@ better than anything I could put here, and they are one tap away.</p>
     dinner crowd has not started, and the perennial complaint about this place is that there is nowhere
     to sit. With nine people, send two people to hold a table the moment you arrive and let the rest
     go shopping for food. Portions are small and prices are high for what they are &mdash; that is the
-    honest consensus &mdash; but the range is unmatched and it is the easiest place in Lisbon to feed
-    five children who want five different things.</p>
+    honest consensus &mdash; but the range is unmatched and it is the easiest place in Lisbon to feed nine
+    people who want nine different things.</p>
     <div class="links">
       <span>Mercado da Ribeira, Av. 24 de Julho, 1200-479 Lisboa</span>
       <span>+351 21 060 7403</span>
@@ -1158,7 +1285,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>16:30</time><div>
-    <h4>Chiado and Baixa on foot</h4>
+    <h4>Chiado and Baixa on foot <span class="tag dim">Unscheduled</span></h4>
     <p>Back uphill from the market and into the streets properly. This is the last unstructured block
     of the trip and the right place for whatever has been missed: the Carmo Convent, roofless since
     the earthquake and left that way on purpose; Pra&ccedil;a do Com&eacute;rcio and the arch;
@@ -1170,7 +1297,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>19:00</time><div>
-    <h4>Miradouro de S&atilde;o Pedro de Alc&acirc;ntara</h4>
+    <h4>Miradouro de S&atilde;o Pedro de Alc&acirc;ntara <span class="tag dim">Free, always open</span></h4>
     <p><b>A correction worth making, because it improves the evening rather than complicating it.</b>
     Your plan calls this &ldquo;sunset views&rdquo;. Sunset on Friday is 20:12, so at seven o'clock the
     sun is still well up &mdash; and in any case this terrace faces <i>east</i>, over the valley to the
@@ -1183,7 +1310,7 @@ better than anything I could put here, and they are one tap away.</p>
     your hotel, which makes it the natural last evening of the trip. The Gl&oacute;ria funicular runs
     up the slope beside it if anyone wants the ride.</p>
     <div class="dress"><b>Dress</b>It is an exposed terrace on a ridge and the temperature drops
-    quickly once the sun is off it. Bring something for the children.</div>
+    quickly once the sun is off it. Bring a layer each.</div>
     <div class="links">
       <span>R. de S&atilde;o Pedro de Alc&acirc;ntara, 1250-238 Lisboa</span>
       <span><a href="https://www.google.com/maps/search/?api=1&query=Miradouro%20de%20Sao%20Pedro%20de%20Alcantara%20Lisboa&query_place_id=ChIJYQgAN4AzGQ0RoeNtM3J56xs" target="_blank" rel="noopener">Map pin</a></span>
@@ -1192,21 +1319,21 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>20:30</time><div>
-    <h4>Dinner at Caf&eacute; de S&atilde;o Bento &mdash; Baixa</h4>
+    <h4>Dinner at Caf&eacute; de S&atilde;o Bento &mdash; Baixa <span class="tag">Booked</span></h4>
     <p>The best-rated table of the trip: 4.8, and a satellite of the original Caf&eacute; de S&atilde;o
     Bento, which has been the unofficial dining room of the Portuguese parliament for decades. The
     reason to go is one dish. The <i>bife</i> &mdash; Lisbon steak with shoestring fries, an optional
     fried egg, and a rich, creamy, peppery sauce &mdash; is what the entire restaurant exists for, and
     review after review talks about the sauce rather than the steak. Order the beans to share to start.
     The menu is short by design.</p>
-    <p><b>Two practical points.</b> It opens at 16:00 Monday to Friday and serves no lunch on weekdays,
-    so 20:30 is right and there is no earlier option. And it is <b>small</b> &mdash; a hundred and
-    fifty reviews against Trindade's nine thousand tells you the size of the room. Nine people,
-    including five children, in a intimate steakhouse on a Friday night is a reservation you make now,
-    not on the day. Call and say nine, and say five are children; they will tell you honestly whether
-    it works, and if it does not, Trindade will take you.</p>
+    <p><b>Worth knowing.</b> It opens at 16:00 Monday to Friday and serves no lunch on weekdays, so
+    20:30 was the only sensible slot. And it is <b>small</b> &mdash; a hundred and
+    fifty reviews against Trindade's nine thousand tells you the size of the room. Nine covers in an
+    intimate steakhouse on a Friday night is a table to hold firmly. Worth noting that this is a
+    short-menu steak restaurant rather than a place with a children's option &mdash; which suits a
+    group of teenagers considerably better than it would have suited small children.</p>
     <p><b>One adjustment worth making.</b> You fly at 11:00 on Saturday, which means leaving the
-    hotel around 08:15 and waking five children at half seven. A 20:30 sitting at a restaurant that
+    hotel around 08:15 and everyone up by half seven. A 20:30 sitting at a restaurant that
     serves until midnight can very easily become a 23:00 finish. Ask for 19:45 or 20:00 instead
     &mdash; the room is no less pleasant an hour earlier, and it turns a difficult Saturday morning
     into an ordinary one.</p>
@@ -1233,7 +1360,7 @@ better than anything I could put here, and they are one tap away.</p>
   breakfast finished by 08:00. Nobody is walking to the miradouro one last time.</div>
 
   <div class="ev"><time>07:30</time><div>
-    <h4>Breakfast, pack, settle</h4>
+    <h4>Breakfast, pack, settle <span class="tag dim">Checkout</span></h4>
     <p>P&aacute;tio do Tijolo lays out a generous buffet and reviewers consistently rate it, so it is
     worth being down early enough to actually eat rather than grabbing a pastry on the way out.
     Settle the bill on Friday night if the desk will let you &mdash; nine people checking out of a
@@ -1249,7 +1376,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>08:15</time><div>
-    <h4>To the airport</h4>
+    <h4>To the airport <span class="tag warn">Taxi &mdash; arrange with reception</span></h4>
     <p>Two pre-booked vans, arranged at the same time as the arrival transfer &mdash; do not leave
     this to two Ubers on the morning. Saturday at 08:15 is the one genuinely easy hour to cross
     Lisbon, so the drive is twenty minutes rather than forty, but that is an argument for booking a
@@ -1261,7 +1388,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>09:00</time><div>
-    <h4>Terminal 1</h4>
+    <h4>Terminal 1 <span class="tag dim">Web check-in Thu</span></h4>
     <p>Aegean departs from T1, the same building you arrived into. Web check-in opens 48 hours ahead
     &mdash; do all nine on Thursday evening, because the bag-drop queue and the check-in queue are
     different lengths and only one of them is avoidable. Security at LIS on a summer Saturday morning
@@ -1276,7 +1403,7 @@ better than anything I could put here, and they are one tap away.</p>
   </div></div>
 
   <div class="ev"><time>11:00</time><div>
-    <h4>A3 721 to Athens</h4>
+    <h4>A3 721 to Athens <span class="tag">Booked</span></h4>
     <p>Three hours fifty-five in the air, landing at Eleftherios Venizelos at 16:55 local. Bear the
     delay record in mind &mdash; roughly two flights in three arrive on time on this route, with a
     typical delay of about half an hour &mdash; and leave Saturday evening in Athens deliberately
@@ -1286,105 +1413,80 @@ better than anything I could put here, and they are one tap away.</p>
 
 <hr class="rule">
 
-<h2 id="activities">The decisions</h2>
-<p class="sub">Four places where there is a real choice to make, and the reasoning behind the
-recommendation in each. Ruled-out options are included with the reason, so that nobody in the group
-re-proposes them on the day.</p>
+<h2 id="activities">Settled, and the two calls left on the day</h2>
+<p class="sub">Everything structural is now booked: tickets, driver and van, and all four dinners.
+What follows records the decisions that were made and why, so nobody reopens them at breakfast, and
+sets out the only two judgements still to be exercised in the moment.</p>
 
-<h3 id="act-swap">Should Wednesday and Friday swap?</h3>
+<h3 id="act-settled">What is fixed</h3>
 <div class="opt pick">
-  <h4>Yes, if the two restaurants can be moved <span class="tag">Recommended</span></h4>
-  <p class="addr">Wednesday: 75% rain, entirely outdoors &middot; Friday: 15% rain, half indoors</p>
-  <p>The case is simple arithmetic. Wednesday's programme &mdash; a roofless cloister, a riverside
-  fortress, an hour on open miradouros, two hours on castle ramparts &mdash; has almost no shelter in
-  it, and carries a three-in-four chance of rain. Friday's programme opens with two hours inside an
-  air-conditioned museum and has a shopping street and a covered market in the middle of it, on the
-  driest day of the four. Swapping them puts the sheltered day on the wet day.</p>
-  <p>Everything that governs the two days permits it. Jer&oacute;nimos, Bel&eacute;m Tower and MAAT
-  are all open Wednesday <i>and</i> Friday &mdash; their closures are Monday and Tuesday. The
-  Gulbenkian is open both days; its closure is Tuesday. The S&eacute; is open both. The castle is open
-  both, until 21:00. Nothing structural breaks.</p>
-  <p><b>What it costs you:</b> two dinner reservations move. Monte Mar sits at Cais do Sodr&eacute;,
-  which is a short hop from either day's endpoint, so that one is easy. Caf&eacute; de S&atilde;o Bento
-  Baixa is the harder call &mdash; it is the smallest room of the four and a Wednesday table may
-  actually be easier to get than a Friday one. If both restaurants can move, swap. If only one can,
-  do not: a half-swap leaves you crossing the city at the wrong end of a long day.</p>
-  <p><b>The other cost is a nicety:</b> Friday currently ends four minutes from your hotel at a
-  viewpoint, which is a good last night. Swapped, the last night ends at a dock in Cais do
-  Sodr&eacute;. Worth weighing.</p>
+  <h4>Booked and dated <span class="tag">No action</span></h4>
+  <p><b>Tickets:</b> Jer&oacute;nimos on Wednesday at 10:30 and MAAT the same day, the latter dated
+  but untimed; Pena Palace and Quinta da Regaleira on Thursday, both timed slots. The only fixed
+  clock times all week are the Jer&oacute;nimos slot, the two Sintra slots, and the dinner
+  reservations &mdash; everything else can absorb a delay.</p>
+  <p><b>Transport:</b> nine-seat van with a driver for the whole of Thursday. That single booking is
+  what makes the Sintra day work &mdash; licensed drivers may enter the restricted zone that private
+  cars are banned from, so you reach the Pena gate directly, Regaleira's absent parking is a
+  non-problem, and Cabo da Roca and Cascais follow without a car to reposition.</p>
+  <p><b>Dinners:</b> Pal&aacute;cio Chiado Tuesday 21:00 &middot; Monte Mar Wednesday 20:30 &middot;
+  Trindade Thursday 20:00 &middot; Caf&eacute; de S&atilde;o Bento Baixa Friday 20:30. Plus
+  Ant&ugrave; Alfama for Wednesday lunch at 15:00.</p>
 </div>
 <div class="opt">
-  <h4>Move Sintra instead <span class="tag dim">Ruled out</span></h4>
-  <p>Friday is the driest day and Sintra is the wettest programme, so on paper Sintra should move to
-  Friday. In practice it cannot: the Pena and Regaleira timed slots you are about to book pin the
-  date, Friday is busier in Sintra than Thursday, and it would push the Bel&eacute;m day onto
-  Thursday with no gain. Sintra stays on Thursday and you take the weather.</p>
-</div>
-<div class="flag"><b>Whatever you decide, decide it tonight.</b> Every ticket below is date-stamped.
-The swap is free before you book and expensive afterwards.</div>
-
-<h3 id="act-sintra">Thursday: how do you actually get around Sintra?</h3>
-<div class="opt pick">
-  <h4>Private driver and a nine-seat van for the day <span class="tag">Recommended</span></h4>
-  <p class="addr">Roughly 08:00&ndash;20:00 &middot; Lisbon &rarr; Pena &rarr; Regaleira &rarr; old town &rarr; Cabo da Roca &rarr; Cascais &rarr; Lisbon</p>
-  <p>This is the option that makes the day as written possible. Licensed drivers and tour operators
-  are permitted inside the restricted zone that private cars are banned from, so a driver can take you
-  to the Pena gate rather than to a car park in the town. It also solves Regaleira, which has no
-  parking nearby at all, and it removes the single worst moment of a self-drive Sintra day &mdash;
-  the search for a space at 09:15 with a 09:30 timed slot ticking.</p>
-  <p>Nine people is one nine-seat van, so it is a single booking rather than a convoy. Ask
-  specifically for: authorisation to enter the Sintra restricted zone, a nine-seat vehicle, and
-  child seats if your youngest needs one.</p>
-  <p><b>What it costs you:</b> money, and a fixed shape to the day. You cannot decide at four o'clock
-  to stay another hour in Cascais without discussing it. For a group this size that structure is
-  mostly a benefit.</p>
+  <h4>Swapping Wednesday and Friday <span class="tag dim">Closed</span></h4>
+  <p>Raised when the daily rain figures read 75% and 15%, and closed on two grounds. The hourly
+  forecast showed Wednesday's rain is a morning event that clears by midday, so the exposed afternoon
+  half of that day is fine as scheduled; and the MAAT ticket is dated Wednesday, which pins the
+  Bel&eacute;m block to that day regardless &mdash; the date is fixed even though the hour is not. Wednesday was resequenced internally instead. Recorded here so
+  it is not re-proposed.</p>
 </div>
 <div class="opt">
-  <h4>Self-drive, park in Sintra town, use bus 434 <span class="tag dim">Workable but slow</span></h4>
-  <p class="addr">Parking &euro;1&ndash;2/hour or &euro;10&ndash;15/day &middot; Bus 434 roughly &euro;4&ndash;7</p>
-  <p>Park at the train station or Portela de Sintra, take the 434 to the Pena gate. It works, and if
-  you already have hire cars booked it is the fallback. But it adds forty-five to sixty minutes to the
-  morning, the 434 queue forms early, and the lots fill before nine in August. If you go this way,
-  leave Lisbon at 07:45 rather than 08:30 and accept that Cabo da Roca may not survive the day.</p>
-</div>
-<div class="opt">
-  <h4>Drive up to Pena <span class="tag warn">Not possible</span></h4>
-  <p>Private cars, rentals and foreign plates are prohibited on Estrada da Pena and enforced by
-  traffic police at the gate, with fines. Reports of drivers being turned around after twenty minutes
-  of climbing are common. Included here so nobody in the group suggests it at eight in the morning.</p>
+  <h4>Self-driving Sintra <span class="tag warn">Never possible</span></h4>
+  <p>Private cars, rentals and foreign plates are prohibited on Estrada da Pena, enforced by traffic
+  police at the gate, with fines. Reports of drivers being turned around after twenty minutes of
+  climbing are common. This is why the van was booked, and it is worth one person in the group knowing
+  it in case anyone suggests a shortcut on the morning.</p>
 </div>
 
-<h3 id="act-belem">Bel&eacute;m Tower: inside, or outside?</h3>
+<h3 id="act-belem">Call one &mdash; Bel&eacute;m Tower, inside or outside?</h3>
 <div class="opt pick">
-  <h4>Book a timed slot tonight, or admire it from the lawn <span class="tag">Either is fine</span></h4>
+  <h4>Decide at the door on Wednesday <span class="tag">Either is fine</span></h4>
   <p class="addr">Av. Bras&iacute;lia &middot; Tue&ndash;Sun, closed Mondays &middot; approx. &euro;15 adult, under-12s free</p>
-  <p>The tower reopened on 27 May 2026 after its first major restoration since 1998, and came back
-  with a slot-based entry system explicitly designed to cap numbers inside. The director's stated
-  reason is that the spiral staircase cannot take a crowd and a freshly restored monument should not
-  receive one. Sources still disagree on published hours &mdash; 09:30&ndash;17:30 and
-  10:00&ndash;18:00 both appear &mdash; so take the time from the ticket, not from a guide.</p>
-  <p>The honest verdict for your group: the interior is five small rooms on a single-file staircase.
-  With five children, in a queue, possibly in rain, the exterior and the bastion give you ninety per
-  cent of the experience for none of the friction, and they are free. Book slots if you can get midday
-  ones; if you cannot, do not treat it as a loss.</p>
+  <p>The tower reopened on 27 May 2026 after its first structural restoration since 1998, and came
+  back on timed slots explicitly designed to cap numbers on a staircase that cannot take a crowd.
+  Arriving at 13:30 without a slot, an entry is unlikely but not impossible &mdash; it is the tail of
+  the day rather than the cruise-coach peak.</p>
+  <p>If a slot is going, take it: with teenagers a single-file staircase is a fair proposition rather
+  than a trial. If none is, this genuinely is not a loss. The exterior, the bastion and the riverside
+  lawn are free, always open, and are where the photograph everyone wants comes from &mdash; and by
+  half one you should be looking at them in sunshine rather than drizzle.</p>
 </div>
 
-<h3 id="act-tables">The four dinners, and which need calling first</h3>
+<h3 id="act-lunch">Call two &mdash; Thursday lunch</h3>
 <div class="opt pick">
-  <h4>Call in this order <span class="tag">Priority</span></h4>
-  <p><b>1. Caf&eacute; de S&atilde;o Bento Baixa</b> (+351 918 449 967) &mdash; smallest room, best
-  rating, Friday night. Highest risk of a no.<br>
-  <b>2. Ant&ugrave; Alfama</b> (+351 21 887 0649) &mdash; small, and a nine-cover lunch booking in
-  peak season needs warning.<br>
-  <b>3. Monte Mar</b> (+351 963 342 983) &mdash; large, but the terrace tables with the view go first.<br>
-  <b>4. Pal&aacute;cio Chiado</b> (+351 21 010 1184) &mdash; large and multi-counter; a 21:00 Tuesday
-  should be straightforward.<br>
-  <b>Trindade</b> (+351 21 342 3506) is the safety net for all of them &mdash; it seats hundreds and
-  it is five minutes from your door.</p>
-  <p>When you call, lead with the number and the composition: <i>nove pessoas, quatro adultos e cinco
-  crian&ccedil;as</i>. Nine is the number that decides whether a small kitchen says yes, and telling
-  them five are children changes how they lay the table rather than whether they take you.</p>
+  <h4>&Aacute;gua e Sal, Azenhas do Mar, 14:20 <span class="tag warn">The one still to book</span></h4>
+  <p class="addr">Largo do Padre Ant&oacute;nio 5, 2705-098 Colares &middot; Thursday lunch 12:30&ndash;16:00 &middot; +351 21 408 3362</p>
+  <p>Chosen over the Sintra old town for two reasons. Quality in the centre is uneven and two in the
+  afternoon is its worst hour; and Thursday's rain sits over the hills in the morning and clears on
+  the coast in the afternoon, so twenty minutes west buys you lunch in the clearance with the Atlantic
+  in front of you. The village &mdash; white houses stacked down a cliff above a natural sea pool
+  &mdash; is worth the stop on its own.</p>
+  <p>Order the grilled fish of the day rather than the seafood rice, which reviewers consistently
+  find a small portion for the money.</p>
 </div>
+<div class="opt">
+  <h4>Furnas do Guincho <span class="tag dim">Fallback</span></h4>
+  <p class="addr">Estrada do Guincho, Cascais &middot; serves continuously 12:30&ndash;00:00 &middot; +351 21 486 9243</p>
+  <p>If the morning overruns and 16:00 becomes unreachable, do not scramble for a table in Sintra.
+  Take Cabo da Roca first and eat afterwards on the Cascais coast road: Cabo da Roca 14:45, lunch
+  15:45, Cascais 17:30. It works precisely because Furnas serves straight through, where almost every
+  other kitchen on that coast shuts lunch at four.</p>
+</div>
+<div class="flag"><b>Thursday closures, so nobody improvises into one.</b> Three obvious seaside
+candidates are <b>shut on Thursdays</b>: B&uacute;zio at Praia das Ma&ccedil;&atilde;s, O Cr&ocirc;a
+at Praia Grande, and Adega das Azenhas. The fallback is on the Cascais side, not further along the
+Colares coast.</div>
 
 <hr class="rule">
 
@@ -1574,7 +1676,22 @@ on that specific day. Dress notes at the end of each.</p>
     23:00. Not to be confused with the Monte Mar counter inside Time Out Market.
     <b>Dress:</b> smart-casual, plus a layer for the terrace.</td></tr>
 
-  <tr class="sec"><td colspan="3">Thursday 27 &middot; after Sintra</td></tr>
+  <tr class="sec"><td colspan="3">Thursday 27 &middot; on the coast, and after Sintra</td></tr>
+  <tr><td class="nm">&Aacute;gua e Sal</td>
+    <td class="mono">+351 21 408 3362<br><a href="https://www.google.com/maps/search/?api=1&query=Agua%20e%20Sal%20Azenhas%20do%20Mar&query_place_id=ChIJxZPzIwncHg0Rk5CoY3UzF5Q" target="_blank" rel="noopener">pin</a></td>
+    <td>Largo do Padre Ant&oacute;nio 5, 2705-098 Colares, on the square at Azenhas do Mar. Fish and
+    seafood, 4.5 / 1,295 reviews, price band 3. Grilled fish of the day, oysters, grouper, lobster
+    salad; service repeatedly described as fast and friendly. Known weakness: the seafood rice is a
+    small portion for the money. <b>Thursday 12:30&ndash;16:00 lunch</b> (and 19:00&ndash;22:00),
+    <b>closed Sundays</b>. <b>Dress:</b> casual, plus a windproof layer for the clifftop.</td></tr>
+  <tr><td class="nm">Furnas do Guincho <span class="tag dim">Plan B</span></td>
+    <td class="mono">+351 21 486 9243<br><a href="https://www.furnasdoguincho.pt/" target="_blank" rel="noopener">site</a><br><a href="https://www.google.com/maps/search/?api=1&query=Furnas%20do%20Guincho%20Cascais&query_place_id=ChIJ399tSUTDHg0R0szjLNuXTzU" target="_blank" rel="noopener">pin</a></td>
+    <td>Estrada do Guincho, 2750-642 Cascais, on the coast road between Cabo da Roca and Cascais.
+    Seafood, 4.5 / 3,898 reviews, price band 4. Fresh fish counter, swordfish, a&ccedil;orda, seafood
+    rice; free off-road parking and step-free access. <b>Serves continuously 12:30&ndash;00:00 every
+    day</b>, which is why it is the fallback when a 16:00 lunch cut-off becomes unreachable. Note the
+    couvert &mdash; bread, shrimp and similar arrive unasked and are charged. <b>Dress:</b>
+    smart-casual.</td></tr>
   <tr><td class="nm">Trindade Brewery</td>
     <td class="mono">+351 21 342 3506<br><a href="https://www.google.com/maps/search/?api=1&query=Cervejaria%20Trindade%20Lisboa&query_place_id=ChIJbymNeX80GQ0ROXnZMyq-WxM" target="_blank" rel="noopener">pin</a></td>
     <td>R. Nova da Trindade 20C, 1200-303. A 13th-century monastery turned 1836 brewery: vaulted halls
@@ -1638,49 +1755,31 @@ on that specific day. Dress notes at the end of each.</p>
 <hr class="rule">
 
 <h2 id="tobook">Still to book</h2>
-<p class="sub">In priority order. The first four are tonight, because you fly tomorrow and every one
-of them is a dated ticket that sells out. The rest can be done by telephone in an hour.</p>
+<p class="sub">One item.</p>
 <table class="tbl">
-  <tr><th style="width:32%">Item</th><th>Why it is where it is</th></tr>
-  <tr><td class="nm">1. Pena Palace timed slots &mdash; Thu 27</td>
-    <td>The hardest constraint in the week. Peak-season slots sell out three to five days ahead and
-    the ones you want are the morning ones. Walk-ups can wait up to three hours. Book at
-    parquesdesintra.pt, and <b>buy the gate-to-palace shuttle at the same time</b> &mdash; it must be
-    purchased in advance and it removes a thirty-minute uphill walk. Free reschedule within a year, so
-    there is no reason to hesitate.</td></tr>
-  <tr><td class="nm">2. Quinta da Regaleira timed slot &mdash; Thu 27</td>
-    <td>Same problem, same day. Slots run every thirty minutes with an hour's grace, and the
-    10:00&ndash;14:00 band sells out days ahead in high season &mdash; which is exactly the band you
-    need. One reviewer records arriving at 10:00 to a sold-out sign.</td></tr>
-  <tr><td class="nm">3. Decide the Wednesday/Friday swap</td>
-    <td>Not a booking, but it gates the next two items and both restaurant calls. Free to decide now,
-    expensive to decide after the tickets are dated. See <a href="#act-swap">the argument</a>.</td></tr>
-  <tr><td class="nm">4. Jer&oacute;nimos &amp; Bel&eacute;m Tower slots</td>
-    <td>Jer&oacute;nimos entry is capacity-controlled, so a timed ticket shortens the queue rather than
-    removing it &mdash; which makes the <i>time</i> on the ticket the thing that matters. Take the
-    first slot of the day. Belem Tower has run on slots since it reopened in May; if midday slots
-    have gone, do the exterior and move on.</td></tr>
-  <tr><td class="nm">5. Caf&eacute; de S&atilde;o Bento Baixa &mdash; nine covers</td>
-    <td>Smallest room, best rating, Friday night. This is the reservation most likely to come back as
-    a no, which is why it is called first among the restaurants. +351 918 449 967.</td></tr>
-  <tr><td class="nm">6. Ant&ugrave; Alfama &mdash; nine covers, Wednesday lunch</td>
-    <td>Small room in the middle of the most visited quarter of the city, in August. +351 21 887 0649.</td></tr>
-  <tr><td class="nm">7. Sintra driver and nine-seat van &mdash; Thu 27</td>
-    <td>Can be arranged tomorrow, but availability on a Thursday in late August will not improve by
-    waiting. Specify: nine seats, authorised for the Sintra restricted zone, and the full
-    Pena&ndash;Regaleira&ndash;Cabo da Roca&ndash;Cascais loop. The hotel can usually arrange this.</td></tr>
-  <tr><td class="nm">8. Airport transfer &mdash; two vehicles, Tue 25</td>
-    <td>Landing at 16:00 into rush hour with nine people and luggage. Pre-booked vans meet you inside
-    arrivals at a fixed price; the alternative is coordinating three cars out of a car park. Confirm
-    with the hotel where vehicles can actually stop on Cal&ccedil;ada do Tijolo.</td></tr>
-  <tr><td class="nm">9. Return transfer &mdash; two vans, Sat 29 08:15</td>
-    <td>Book it with the arrival transfer, in the same call. An 11:00 flight means airport by 09:00
-    and vehicles at the lane by 08:15, and that is not a morning to be negotiating with a ride-hailing
-    app from a cobbled calçada with nine people and the luggage. Confirm with reception on Friday
-    where the cars can physically stop.</td></tr>
-  <tr><td class="nm">10. Monte Mar and Pal&aacute;cio Chiado</td>
-    <td>Both large enough to be likely, both worth calling anyway &mdash; at Monte Mar specifically to
-    ask for a terrace table, which is the whole reason to go.</td></tr>
+  <tr><th style="width:34%">Item</th><th>Why it matters</th></tr>
+  <tr><td class="nm">&Aacute;gua e Sal &mdash; nine covers, Thursday 14:20<br>
+    <span class="mono">+351 21 408 3362</span></td>
+    <td>Lunch service ends at <b>16:00</b> on Thursdays, so the table has to be held rather than
+    hoped for, and nine covers in a village restaurant in August is not a walk-in. Call today. Tell
+    the driver the lunch destination is <b>Azenhas do Mar, not Sintra centre</b> &mdash; every
+    driver's default assumption for a two o'clock Sintra lunch is the old town. If they cannot take
+    nine, do not chase another table along the Colares coast; switch to
+    <a href="#act-lunch">Furnas do Guincho</a>, which needs no booking to be viable.</td></tr>
+</table>
+
+<h3>Already settled</h3>
+<table class="tbl">
+  <tr><th style="width:34%">Item</th><th>Status</th></tr>
+  <tr><td class="nm">Jer&oacute;nimos &middot; MAAT</td><td class="mono">Booked, Wednesday. Jer&oacute;nimos is a 10:30 timed slot; the MAAT ticket is dated but untimed, so it is the day's flex.</td></tr>
+  <tr><td class="nm">Pena Palace &middot; Quinta da Regaleira</td><td class="mono">Booked, Thursday, timed slots.</td></tr>
+  <tr><td class="nm">Driver and nine-seat van</td><td class="mono">Booked for Thursday, full day.</td></tr>
+  <tr><td class="nm">Pal&aacute;cio Chiado &middot; Ant&ugrave; Alfama &middot; Monte Mar &middot; Trindade &middot; Caf&eacute; de S&atilde;o Bento Baixa</td>
+    <td class="mono">All booked.</td></tr>
+  <tr><td class="nm">Airport transfers</td>
+    <td class="mono">Deliberately open &mdash; taxi rank or ride-hailing, decided at the kerb. Three
+    saloons either way; no child seats needed for anyone in this party. Ask reception where cars stop
+    on the cal&ccedil;ada and send drivers a pin of that spot rather than the street address.</td></tr>
 </table>
 
 <footer>
@@ -1688,7 +1787,7 @@ of them is a dated ticket that sells out. The rest can be done by telephone in a
   confirmed schedule. Opening hours are published seasonal schedules and, where two credible sources
   disagreed, both are shown rather than one being chosen; confirm on the ticket. Ticket prices are
   indicative and several changed in January 2026. Telephone numbers, addresses and ratings are as
-  listed publicly at the time of writing. Weather was re-checked on the morning of 24 August for Lisbon, Sintra and Cascais separately, and had not moved from the previous day; it is still a forecast and will move. Re-check the night before Wednesday and Thursday. Sunrise and sunset are
+  listed publicly at the time of writing. Weather was checked twice on 24 August, including a period-by-period forecast from the Norwegian Meteorological Institute updated at 09:16, for Lisbon, Sintra and Cascais separately, and had not moved from the previous day; it is still a forecast and will move. Re-check the night before Wednesday and Thursday. Sunrise and sunset are
   calculated for Lisbon on the actual dates. Map data &copy; OpenStreetMap contributors.
   Photographs from Wikimedia Commons under CC BY-SA licences: Jer&oacute;nimos cloister; Torre de
   Bel&eacute;m gardens; Pal&aacute;cio da Pena by Uwe Aranas (CEphoto); Po&ccedil;o Inici&aacute;tico,
@@ -1770,20 +1869,22 @@ of them is a dated ticket that sells out. The rest can be done by telephone in a
 
   var PLACES = [
     ['Pal&aacute;cio Chiado', 38.709682, -9.143029, 'dinner', 'Tuesday dinner', 'ChIJNbReWH40GQ0RcUjkcqCogWI'],
-    ['Jer&oacute;nimos Monastery', 38.697891, -9.206704, 'sight', 'Wednesday 09:30', 'ChIJS5zCw0LLHg0R7euWjjRddYc'],
-    ['Past&eacute;is de Bel&eacute;m', 38.697511, -9.203228, 'tapas', 'Wednesday 11:00', 'ChIJW3H9LkXLHg0RZZZttMb27_8'],
-    ['Bel&eacute;m Tower', 38.691670, -9.216110, 'sight', 'Wednesday 12:00 &mdash; slot ticket needed', ''],
-    ['MAAT', 38.695856, -9.193312, 'sight', 'Wednesday, riverside', 'ChIJkfTl003LHg0RxFtZGUxQE8s'],
-    ['Ant&ugrave; Alfama', 38.710880, -9.129484, 'dinner', 'Wednesday lunch', 'ChIJT4h3au81GQ0R74BRLJksMBo'],
+    ['Jer&oacute;nimos Monastery', 38.697891, -9.206704, 'sight', 'Wednesday 10:30 slot &mdash; queue by 10:10', 'ChIJS5zCw0LLHg0R7euWjjRddYc'],
+    ['Past&eacute;is de Bel&eacute;m', 38.697511, -9.203228, 'tapas', 'Wednesday 09:30', 'ChIJW3H9LkXLHg0RZZZttMb27_8'],
+    ['Bel&eacute;m Tower', 38.691670, -9.216110, 'sight', 'Wednesday 13:30 &mdash; exterior after the rain clears', ''],
+    ['MAAT', 38.695856, -9.193312, 'sight', 'Wednesday, around 12:00 &mdash; booked, dated but untimed', 'ChIJkfTl003LHg0RxFtZGUxQE8s'],
+    ['Ant&ugrave; Alfama', 38.710880, -9.129484, 'dinner', 'Wednesday 15:00 lunch &mdash; booked', 'ChIJT4h3au81GQ0R74BRLJksMBo'],
     ['Miradouro das Portas do Sol', 38.711925, -9.129957, 'sight', 'Wednesday afternoon', 'ChIJlwybZnY0GQ0RwvOJskKjhrs'],
     ['Miradouro de Santa Luzia', 38.711696, -9.130197, 'sight', 'Wednesday afternoon', 'ChIJx-Rwl4QzGQ0RaSfN7SE7IEE'],
-    ['S&eacute; de Lisboa', 38.709834, -9.132954, 'sight', 'Wednesday &mdash; shuts 18:00', 'ChIJm9xRPnc0GQ0RGWK34RwdbpI'],
-    ['Castelo de S&atilde;o Jorge', 38.713909, -9.133476, 'sight', 'Wednesday 17:30', 'ChIJm8MOtHc0GQ0R1zPkmUFwwLQ'],
+    ['S&eacute; de Lisboa', 38.709834, -9.132954, 'sight', 'Wednesday &mdash; optional, shuts 18:00', 'ChIJm9xRPnc0GQ0RGWK34RwdbpI'],
+    ['Castelo de S&atilde;o Jorge', 38.713909, -9.133476, 'sight', 'Wednesday 18:00', 'ChIJm8MOtHc0GQ0R1zPkmUFwwLQ'],
     ['Monte Mar Lisboa', 38.705862, -9.148696, 'dinner', 'Wednesday dinner', 'ChIJLa-G4YY0GQ0RLU2h24IeqX4'],
     ['Pena Palace', 38.787585, -9.390609, 'sight', 'Thursday 09:30 &mdash; timed slot', 'ChIJZ1qc8r_aHg0RWDtny30aJ3c'],
     ['Quinta da Regaleira', 38.796307, -9.396024, 'sight', 'Thursday 12:30 &mdash; timed slot', 'ChIJe9TGZMLaHg0RI2WK1BbF4b8'],
-    ['Cabo da Roca', 38.780428, -9.498917, 'sight', 'Thursday 16:30', 'ChIJjUNdI8DaHg0Rr7P8mKjYOpU'],
-    ['Cascais', 38.696061, -9.430365, 'sight', 'Thursday 17:45', 'ChIJl5q3eXPEHg0RwrsHGH47DYc'],
+    ['&Aacute;gua e Sal, Azenhas do Mar', 38.840366, -9.460600, 'dinner', 'Thursday 14:20 lunch &mdash; still to book', 'ChIJxZPzIwncHg0Rk5CoY3UzF5Q'],
+    ['Furnas do Guincho', 38.695329, -9.456778, 'tapas', 'Thursday plan B &mdash; serves continuously', 'ChIJ399tSUTDHg0R0szjLNuXTzU'],
+    ['Cabo da Roca', 38.780428, -9.498917, 'sight', 'Thursday 16:15', 'ChIJjUNdI8DaHg0Rr7P8mKjYOpU'],
+    ['Cascais', 38.696061, -9.430365, 'sight', 'Thursday 17:40', 'ChIJl5q3eXPEHg0RwrsHGH47DYc'],
     ['Trindade Brewery', 38.712541, -9.142476, 'dinner', 'Thursday dinner &mdash; 5 min from the hotel', 'ChIJbymNeX80GQ0ROXnZMyq-WxM'],
     ['Calouste Gulbenkian Museum', 38.737812, -9.153546, 'sight', 'Friday 10:00', 'ChIJNTZ10A0zGQ0ROwhyCh2mkwg'],
     ['Time Out Market', 38.707061, -9.145669, 'market', 'Friday 15:00', 'ChIJdWBeWYc0GQ0RktxySU7hjxM'],
